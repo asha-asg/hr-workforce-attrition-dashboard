@@ -1,0 +1,1501 @@
+employee_id,department,role_level,tenure_years,salary_band,monthly_comp,overtime_flag,commute_distance_bucket,work_life_score,satisfaction_score,attrition_flag,attrition_status
+EMP-0001,Operations,Lead,6.3,Band 4,11860.0,No,0-5 km,2,3,0,Active
+EMP-0002,Sales,Entry,1.3,Band 1,2963.0,Yes,6-15 km,4,3,1,Left
+EMP-0003,Engineering,Entry,0.9,Band 1,3205.0,No,6-15 km,3,3,0,Active
+EMP-0004,Customer Support,Entry,2.4,Band 1,3637.0,Yes,0-5 km,3,2,1,Left
+EMP-0005,Operations,Lead,8.8,Band 4,13221.0,No,0-5 km,3,3,0,Active
+EMP-0006,Customer Support,Mid,2.3,Band 2,5534.0,Yes,16-30 km,3,3,0,Active
+EMP-0007,Engineering,Senior,12.2,Band 3,9557.0,No,6-15 km,4,3,0,Active
+EMP-0008,Operations,Lead,3.5,Band 4,13054.0,No,6-15 km,4,3,0,Active
+EMP-0009,Operations,Entry,1.2,Band 1,3889.0,Yes,6-15 km,4,4,1,Left
+EMP-0010,Sales,Mid,8.9,Band 2,4946.0,No,30+ km,4,4,1,Left
+EMP-0011,Operations,Mid,1.2,Band 2,5143.0,No,16-30 km,2,2,0,Active
+EMP-0012,Sales,Mid,4.5,Band 2,5549.0,No,16-30 km,3,3,0,Active
+EMP-0013,Operations,Senior,1.5,Band 3,8329.0,No,0-5 km,4,3,0,Active
+EMP-0014,Customer Support,Senior,3.7,Band 3,9263.0,No,16-30 km,3,3,0,Active
+EMP-0015,Customer Support,Entry,0.3,Band 1,3453.0,No,30+ km,4,1,1,Left
+EMP-0016,Sales,Mid,2.6,Band 2,5340.0,Yes,0-5 km,4,3,0,Active
+EMP-0017,Sales,Mid,8.8,Band 2,4645.0,No,16-30 km,4,4,0,Active
+EMP-0018,Human Resources,Entry,5.0,Band 1,3433.0,No,6-15 km,3,2,0,Active
+EMP-0019,Sales,Mid,0.8,Band 2,5357.0,Yes,6-15 km,2,4,1,Left
+EMP-0020,Sales,Entry,1.6,Band 1,3470.0,No,16-30 km,3,4,0,Active
+EMP-0021,Engineering,Senior,4.2,Band 3,8964.0,No,6-15 km,3,2,0,Active
+EMP-0022,Sales,Senior,5.3,Band 3,8303.0,No,0-5 km,3,4,0,Active
+EMP-0023,Sales,Entry,0.5,Band 1,3049.0,No,6-15 km,4,2,0,Active
+EMP-0024,Finance,Entry,0.7,Band 1,3292.0,Yes,30+ km,1,4,1,Left
+EMP-0025,Sales,Mid,3.2,Band 2,5440.0,No,6-15 km,1,1,0,Active
+EMP-0026,Sales,Mid,1.0,Band 2,5709.0,No,16-30 km,2,3,0,Active
+EMP-0027,Operations,Senior,5.8,Band 3,9528.0,No,30+ km,4,1,0,Active
+EMP-0028,Operations,Mid,3.8,Band 2,6190.0,No,16-30 km,4,3,0,Active
+EMP-0029,Operations,Mid,4.8,Band 2,5114.0,Yes,6-15 km,1,2,1,Left
+EMP-0030,Human Resources,Senior,6.5,Band 3,9451.0,No,30+ km,2,2,0,Active
+EMP-0031,Sales,Mid,2.7,Band 2,4454.0,No,6-15 km,4,4,0,Active
+EMP-0032,Customer Support,Lead,7.9,Band 4,10887.0,No,0-5 km,3,2,0,Active
+EMP-0033,Customer Support,Entry,1.2,Band 1,2841.0,No,6-15 km,2,3,0,Active
+EMP-0034,Customer Support,Entry,1.8,Band 1,3109.0,No,16-30 km,4,2,0,Active
+EMP-0035,Engineering,Mid,0.5,Band 2,5766.0,No,0-5 km,3,4,0,Active
+EMP-0036,Operations,Mid,2.3,Band 2,5377.0,Yes,30+ km,3,3,1,Left
+EMP-0037,Finance,Mid,2.5,Band 2,4460.0,No,6-15 km,3,1,1,Left
+EMP-0038,Operations,Mid,3.9,Band 2,4413.0,No,16-30 km,1,3,1,Left
+EMP-0039,Operations,Mid,2.5,Band 2,5830.0,No,0-5 km,3,3,0,Active
+EMP-0040,Customer Support,Senior,6.0,Band 3,6814.0,No,6-15 km,4,2,0,Active
+EMP-0041,Sales,Entry,3.0,Band 1,3269.0,No,16-30 km,3,3,0,Active
+EMP-0042,Human Resources,Mid,4.7,Band 2,5123.0,No,6-15 km,1,4,0,Active
+EMP-0043,Sales,Entry,2.0,Band 1,3762.0,No,16-30 km,4,4,0,Active
+EMP-0044,Human Resources,Mid,6.2,Band 2,4633.0,No,16-30 km,4,3,0,Active
+EMP-0045,Customer Support,Senior,7.1,Band 3,6910.0,No,16-30 km,4,1,0,Active
+EMP-0046,Human Resources,Mid,6.2,Band 2,4774.0,No,0-5 km,2,4,0,Active
+EMP-0047,Sales,Senior,7.5,Band 3,7387.0,No,16-30 km,1,3,1,Left
+EMP-0048,Customer Support,Lead,10.0,Band 4,11856.0,Yes,6-15 km,4,2,1,Left
+EMP-0049,Finance,Entry,1.4,Band 1,3615.0,No,0-5 km,2,3,0,Active
+EMP-0050,Finance,Mid,3.0,Band 2,4608.0,Yes,6-15 km,4,1,1,Left
+EMP-0051,Operations,Senior,2.4,Band 3,7264.0,Yes,16-30 km,2,3,0,Active
+EMP-0052,Finance,Mid,9.3,Band 2,5493.0,No,16-30 km,3,4,0,Active
+EMP-0053,Engineering,Senior,5.0,Band 3,8963.0,No,16-30 km,3,3,0,Active
+EMP-0054,Operations,Lead,3.2,Band 4,13697.0,No,30+ km,2,2,0,Active
+EMP-0055,Customer Support,Mid,3.6,Band 2,5587.0,No,0-5 km,1,2,1,Left
+EMP-0056,Operations,Mid,1.7,Band 2,5878.0,No,0-5 km,2,4,0,Active
+EMP-0057,Finance,Lead,6.5,Band 4,11546.0,No,6-15 km,3,3,0,Active
+EMP-0058,Engineering,Entry,4.2,Band 1,4076.0,No,0-5 km,3,4,0,Active
+EMP-0059,Human Resources,Senior,12.6,Band 3,8450.0,No,6-15 km,3,3,0,Active
+EMP-0060,Operations,Entry,3.1,Band 1,3057.0,No,16-30 km,2,1,0,Active
+EMP-0061,Human Resources,Mid,8.3,Band 2,4733.0,No,16-30 km,3,3,0,Active
+EMP-0062,Human Resources,Mid,5.1,Band 2,4879.0,No,16-30 km,2,4,0,Active
+EMP-0063,Finance,Mid,4.1,Band 2,5960.0,No,6-15 km,3,3,0,Active
+EMP-0064,Human Resources,Senior,12.4,Band 3,8287.0,No,30+ km,3,2,0,Active
+EMP-0065,Sales,Lead,4.8,Band 4,13426.0,Yes,16-30 km,1,3,0,Active
+EMP-0066,Engineering,Senior,2.6,Band 3,7799.0,No,16-30 km,3,3,0,Active
+EMP-0067,Customer Support,Senior,11.2,Band 3,6952.0,No,0-5 km,2,3,0,Active
+EMP-0068,Customer Support,Mid,4.5,Band 2,5226.0,Yes,0-5 km,3,4,1,Left
+EMP-0069,Engineering,Mid,9.7,Band 2,5915.0,No,16-30 km,3,1,0,Active
+EMP-0070,Human Resources,Lead,7.6,Band 4,11902.0,No,16-30 km,3,1,1,Left
+EMP-0071,Sales,Lead,9.4,Band 4,10271.0,Yes,30+ km,4,4,0,Active
+EMP-0072,Human Resources,Entry,1.4,Band 1,3593.0,Yes,16-30 km,4,1,0,Active
+EMP-0073,Customer Support,Mid,5.8,Band 2,5145.0,No,6-15 km,3,3,0,Active
+EMP-0074,Finance,Mid,4.5,Band 2,6269.0,No,6-15 km,3,3,0,Active
+EMP-0075,Customer Support,Entry,0.9,Band 1,3321.0,No,6-15 km,4,3,0,Active
+EMP-0076,Sales,Entry,0.8,Band 1,3215.0,Yes,0-5 km,4,4,1,Left
+EMP-0077,Sales,Mid,3.1,Band 2,5832.0,No,0-5 km,1,3,0,Active
+EMP-0078,Operations,Entry,3.9,Band 1,3120.0,Yes,0-5 km,2,4,1,Left
+EMP-0079,Sales,Mid,2.0,Band 2,6203.0,Yes,0-5 km,3,2,0,Active
+EMP-0080,Engineering,Lead,9.7,Band 4,10534.0,No,16-30 km,3,3,0,Active
+EMP-0081,Sales,Mid,8.3,Band 2,6288.0,No,30+ km,4,2,0,Active
+EMP-0082,Sales,Mid,4.1,Band 2,4996.0,Yes,6-15 km,3,3,0,Active
+EMP-0083,Operations,Entry,0.3,Band 1,3707.0,No,6-15 km,3,3,0,Active
+EMP-0084,Customer Support,Entry,2.1,Band 1,4180.0,Yes,6-15 km,3,3,1,Left
+EMP-0085,Operations,Mid,2.8,Band 2,4697.0,No,16-30 km,3,4,0,Active
+EMP-0086,Operations,Mid,3.2,Band 2,5048.0,Yes,0-5 km,3,3,0,Active
+EMP-0087,Operations,Mid,0.5,Band 2,5842.0,No,16-30 km,1,1,0,Active
+EMP-0088,Operations,Senior,6.5,Band 3,7425.0,Yes,6-15 km,3,3,0,Active
+EMP-0089,Operations,Mid,1.1,Band 2,5511.0,Yes,30+ km,4,2,1,Left
+EMP-0090,Operations,Mid,5.7,Band 2,4510.0,No,6-15 km,1,1,1,Left
+EMP-0091,Operations,Senior,2.9,Band 3,9130.0,No,16-30 km,3,3,0,Active
+EMP-0092,Engineering,Entry,2.2,Band 1,3457.0,No,6-15 km,3,4,0,Active
+EMP-0093,Customer Support,Senior,11.1,Band 3,8686.0,No,6-15 km,4,4,0,Active
+EMP-0094,Finance,Mid,4.7,Band 2,5576.0,No,0-5 km,4,4,0,Active
+EMP-0095,Human Resources,Lead,3.0,Band 4,12151.0,No,30+ km,3,2,0,Active
+EMP-0096,Sales,Senior,10.7,Band 3,8709.0,No,0-5 km,4,2,0,Active
+EMP-0097,Operations,Lead,9.4,Band 4,12644.0,No,6-15 km,2,1,0,Active
+EMP-0098,Engineering,Mid,2.6,Band 2,4660.0,No,16-30 km,4,1,0,Active
+EMP-0099,Human Resources,Senior,5.1,Band 3,7515.0,Yes,6-15 km,4,3,0,Active
+EMP-0100,Engineering,Entry,0.7,Band 1,3647.0,No,6-15 km,2,4,0,Active
+EMP-0101,Sales,Mid,5.0,Band 2,5291.0,No,30+ km,3,4,0,Active
+EMP-0102,Sales,Senior,3.1,Band 3,8544.0,Yes,6-15 km,2,4,0,Active
+EMP-0103,Engineering,Mid,2.1,Band 2,6097.0,No,0-5 km,3,1,0,Active
+EMP-0104,Sales,Senior,4.0,Band 3,7963.0,Yes,0-5 km,3,3,1,Left
+EMP-0105,Customer Support,Lead,6.7,Band 4,13453.0,No,30+ km,4,1,0,Active
+EMP-0106,Human Resources,Entry,1.5,Band 1,3919.0,No,0-5 km,2,2,0,Active
+EMP-0107,Operations,Senior,13.7,Band 3,7294.0,Yes,6-15 km,3,3,0,Active
+EMP-0108,Sales,Mid,3.7,Band 2,4801.0,Yes,30+ km,3,3,0,Active
+EMP-0109,Sales,Senior,9.3,Band 3,8015.0,No,6-15 km,4,1,0,Active
+EMP-0110,Operations,Entry,4.3,Band 1,3468.0,No,6-15 km,3,4,0,Active
+EMP-0111,Customer Support,Entry,1.5,Band 1,3335.0,Yes,0-5 km,4,3,1,Left
+EMP-0112,Engineering,Senior,12.9,Band 3,6837.0,No,16-30 km,4,3,0,Active
+EMP-0113,Customer Support,Entry,0.9,Band 1,3399.0,No,6-15 km,3,4,1,Left
+EMP-0114,Sales,Senior,11.8,Band 3,8621.0,Yes,16-30 km,4,2,0,Active
+EMP-0115,Engineering,Senior,12.7,Band 3,9191.0,No,6-15 km,2,3,0,Active
+EMP-0116,Customer Support,Entry,1.4,Band 1,3842.0,Yes,6-15 km,3,4,0,Active
+EMP-0117,Operations,Mid,3.9,Band 2,4470.0,No,6-15 km,3,4,0,Active
+EMP-0118,Finance,Entry,1.0,Band 1,3380.0,No,0-5 km,3,2,0,Active
+EMP-0119,Engineering,Senior,4.4,Band 3,7808.0,Yes,16-30 km,3,3,1,Left
+EMP-0120,Engineering,Mid,0.6,Band 2,5221.0,No,0-5 km,3,3,0,Active
+EMP-0121,Engineering,Mid,1.7,Band 2,6031.0,No,6-15 km,4,4,0,Active
+EMP-0122,Finance,Entry,2.5,Band 1,3118.0,Yes,6-15 km,3,2,1,Left
+EMP-0123,Operations,Lead,13.9,Band 4,11663.0,No,6-15 km,3,3,0,Active
+EMP-0124,Human Resources,Entry,1.0,Band 1,3221.0,No,0-5 km,3,2,0,Active
+EMP-0125,Human Resources,Lead,8.3,Band 4,12438.0,Yes,6-15 km,4,3,0,Active
+EMP-0126,Sales,Senior,4.8,Band 3,8594.0,Yes,16-30 km,2,4,1,Left
+EMP-0127,Sales,Entry,0.6,Band 1,3472.0,Yes,0-5 km,4,2,1,Left
+EMP-0128,Sales,Entry,3.4,Band 1,3816.0,No,16-30 km,2,3,0,Active
+EMP-0129,Sales,Senior,3.0,Band 3,8197.0,No,30+ km,3,4,0,Active
+EMP-0130,Engineering,Entry,4.1,Band 1,2860.0,No,6-15 km,1,2,0,Active
+EMP-0131,Operations,Entry,1.4,Band 1,3785.0,No,0-5 km,3,4,0,Active
+EMP-0132,Sales,Senior,1.7,Band 3,7679.0,No,0-5 km,4,4,0,Active
+EMP-0133,Sales,Entry,0.9,Band 1,4011.0,No,30+ km,3,2,0,Active
+EMP-0134,Operations,Entry,1.2,Band 1,2875.0,No,30+ km,3,3,0,Active
+EMP-0135,Engineering,Lead,5.2,Band 4,13513.0,No,30+ km,3,4,0,Active
+EMP-0136,Human Resources,Senior,4.5,Band 3,8484.0,No,0-5 km,2,2,0,Active
+EMP-0137,Customer Support,Mid,5.8,Band 2,5477.0,Yes,0-5 km,3,1,0,Active
+EMP-0138,Engineering,Mid,0.7,Band 2,5765.0,Yes,6-15 km,3,4,1,Left
+EMP-0139,Engineering,Senior,2.9,Band 3,9210.0,No,0-5 km,2,3,0,Active
+EMP-0140,Customer Support,Mid,3.0,Band 2,5491.0,No,30+ km,3,3,0,Active
+EMP-0141,Customer Support,Mid,1.4,Band 2,5591.0,No,6-15 km,3,3,0,Active
+EMP-0142,Finance,Senior,6.1,Band 3,8929.0,Yes,6-15 km,4,2,0,Active
+EMP-0143,Customer Support,Mid,2.1,Band 2,5697.0,No,16-30 km,3,3,0,Active
+EMP-0144,Customer Support,Mid,4.9,Band 2,6299.0,Yes,0-5 km,3,3,0,Active
+EMP-0145,Customer Support,Mid,2.6,Band 2,5700.0,Yes,0-5 km,3,4,0,Active
+EMP-0146,Engineering,Senior,3.0,Band 3,7880.0,No,0-5 km,4,3,0,Active
+EMP-0147,Operations,Entry,1.5,Band 1,3495.0,No,6-15 km,3,3,1,Left
+EMP-0148,Human Resources,Entry,3.0,Band 1,3041.0,Yes,0-5 km,3,3,0,Active
+EMP-0149,Sales,Mid,8.7,Band 2,5754.0,No,0-5 km,3,3,0,Active
+EMP-0150,Customer Support,Entry,0.4,Band 1,2811.0,No,6-15 km,2,1,1,Left
+EMP-0151,Engineering,Entry,1.3,Band 1,3533.0,No,6-15 km,3,3,1,Left
+EMP-0152,Human Resources,Senior,5.5,Band 3,8661.0,No,6-15 km,3,3,0,Active
+EMP-0153,Sales,Mid,6.9,Band 2,4567.0,No,0-5 km,3,3,0,Active
+EMP-0154,Sales,Entry,0.4,Band 1,4047.0,No,6-15 km,1,2,0,Active
+EMP-0155,Customer Support,Senior,14.5,Band 3,7642.0,No,0-5 km,3,3,0,Active
+EMP-0156,Human Resources,Mid,5.3,Band 2,4302.0,No,16-30 km,3,2,0,Active
+EMP-0157,Customer Support,Mid,2.7,Band 2,6256.0,No,6-15 km,3,4,0,Active
+EMP-0158,Sales,Entry,0.3,Band 1,3881.0,No,16-30 km,2,1,1,Left
+EMP-0159,Finance,Mid,4.7,Band 2,6443.0,No,6-15 km,1,3,0,Active
+EMP-0160,Finance,Lead,13.0,Band 4,10146.0,No,0-5 km,2,3,0,Active
+EMP-0161,Engineering,Senior,6.1,Band 3,7714.0,No,0-5 km,3,1,1,Left
+EMP-0162,Engineering,Mid,1.9,Band 2,4693.0,No,6-15 km,4,3,0,Active
+EMP-0163,Operations,Mid,10.0,Band 2,4386.0,No,16-30 km,1,4,0,Active
+EMP-0164,Sales,Entry,2.6,Band 1,3054.0,Yes,6-15 km,4,2,0,Active
+EMP-0165,Engineering,Mid,3.7,Band 2,5701.0,Yes,0-5 km,2,2,0,Active
+EMP-0166,Human Resources,Mid,3.0,Band 2,5049.0,No,0-5 km,1,3,0,Active
+EMP-0167,Operations,Mid,4.6,Band 2,4805.0,No,16-30 km,3,2,0,Active
+EMP-0168,Sales,Entry,3.7,Band 1,2919.0,No,6-15 km,2,2,0,Active
+EMP-0169,Human Resources,Senior,16.0,Band 3,9044.0,No,16-30 km,2,4,0,Active
+EMP-0170,Sales,Entry,0.9,Band 1,4016.0,Yes,6-15 km,3,4,0,Active
+EMP-0171,Finance,Lead,6.4,Band 4,12940.0,No,0-5 km,2,3,0,Active
+EMP-0172,Engineering,Mid,3.5,Band 2,4761.0,No,16-30 km,1,4,0,Active
+EMP-0173,Operations,Mid,2.9,Band 2,6414.0,No,0-5 km,2,1,1,Left
+EMP-0174,Operations,Mid,6.2,Band 2,4577.0,No,16-30 km,4,4,0,Active
+EMP-0175,Sales,Mid,3.2,Band 2,6450.0,No,16-30 km,4,1,0,Active
+EMP-0176,Sales,Entry,3.0,Band 1,3946.0,No,30+ km,4,2,1,Left
+EMP-0177,Operations,Entry,1.0,Band 1,4111.0,No,6-15 km,4,1,0,Active
+EMP-0178,Engineering,Mid,2.0,Band 2,4962.0,Yes,6-15 km,3,2,0,Active
+EMP-0179,Operations,Senior,1.7,Band 3,7733.0,Yes,30+ km,1,4,0,Active
+EMP-0180,Finance,Mid,6.8,Band 2,4874.0,No,0-5 km,3,1,0,Active
+EMP-0181,Finance,Lead,9.3,Band 4,10421.0,No,0-5 km,3,2,0,Active
+EMP-0182,Operations,Entry,2.8,Band 1,3755.0,No,6-15 km,3,2,0,Active
+EMP-0183,Operations,Mid,4.9,Band 2,4363.0,No,0-5 km,2,3,0,Active
+EMP-0184,Finance,Senior,13.9,Band 3,6827.0,Yes,6-15 km,2,3,0,Active
+EMP-0185,Engineering,Mid,4.0,Band 2,5996.0,No,0-5 km,3,3,0,Active
+EMP-0186,Finance,Senior,8.7,Band 3,7899.0,No,16-30 km,3,3,0,Active
+EMP-0187,Operations,Lead,5.5,Band 4,12381.0,No,6-15 km,4,4,0,Active
+EMP-0188,Engineering,Mid,2.6,Band 2,5395.0,No,16-30 km,2,3,0,Active
+EMP-0189,Customer Support,Mid,1.5,Band 2,5054.0,Yes,0-5 km,3,2,0,Active
+EMP-0190,Engineering,Mid,6.7,Band 2,4437.0,No,30+ km,3,4,0,Active
+EMP-0191,Engineering,Entry,0.9,Band 1,3656.0,No,30+ km,3,1,0,Active
+EMP-0192,Engineering,Entry,0.8,Band 1,3825.0,No,6-15 km,3,3,0,Active
+EMP-0193,Finance,Mid,7.2,Band 2,4885.0,No,16-30 km,4,4,0,Active
+EMP-0194,Engineering,Entry,4.4,Band 1,2855.0,No,0-5 km,3,2,0,Active
+EMP-0195,Operations,Senior,3.1,Band 3,8063.0,No,6-15 km,3,2,0,Active
+EMP-0196,Customer Support,Senior,6.8,Band 3,7102.0,Yes,6-15 km,3,3,0,Active
+EMP-0197,Sales,Senior,4.3,Band 3,7767.0,Yes,0-5 km,3,3,0,Active
+EMP-0198,Sales,Lead,8.8,Band 4,13399.0,Yes,0-5 km,1,1,1,Left
+EMP-0199,Sales,Mid,2.8,Band 2,5479.0,Yes,6-15 km,3,3,0,Active
+EMP-0200,Operations,Mid,2.3,Band 2,6032.0,Yes,16-30 km,3,4,0,Active
+EMP-0201,Operations,Senior,5.6,Band 3,8315.0,No,6-15 km,2,2,0,Active
+EMP-0202,Sales,Mid,8.0,Band 2,4940.0,No,30+ km,1,1,0,Active
+EMP-0203,Finance,Senior,10.5,Band 3,8555.0,No,6-15 km,4,3,0,Active
+EMP-0204,Engineering,Lead,7.1,Band 4,12150.0,No,0-5 km,2,2,0,Active
+EMP-0205,Customer Support,Senior,5.0,Band 3,6828.0,Yes,16-30 km,2,1,0,Active
+EMP-0206,Operations,Mid,5.6,Band 2,5255.0,No,6-15 km,3,4,0,Active
+EMP-0207,Sales,Senior,5.8,Band 3,8596.0,No,6-15 km,3,2,0,Active
+EMP-0208,Human Resources,Mid,3.0,Band 2,5836.0,No,30+ km,2,2,0,Active
+EMP-0209,Engineering,Mid,4.8,Band 2,5754.0,No,6-15 km,2,4,0,Active
+EMP-0210,Operations,Lead,10.1,Band 4,10204.0,No,6-15 km,3,2,0,Active
+EMP-0211,Customer Support,Entry,2.5,Band 1,3488.0,No,16-30 km,2,4,0,Active
+EMP-0212,Customer Support,Mid,1.4,Band 2,6091.0,Yes,30+ km,4,3,1,Left
+EMP-0213,Customer Support,Senior,7.7,Band 3,8061.0,Yes,6-15 km,3,3,1,Left
+EMP-0214,Operations,Mid,3.1,Band 2,5694.0,Yes,6-15 km,4,4,0,Active
+EMP-0215,Finance,Lead,5.8,Band 4,10403.0,Yes,0-5 km,2,3,1,Left
+EMP-0216,Customer Support,Mid,10.0,Band 2,5818.0,No,6-15 km,3,3,0,Active
+EMP-0217,Engineering,Mid,3.6,Band 2,6232.0,No,6-15 km,3,4,0,Active
+EMP-0218,Finance,Senior,7.5,Band 3,8071.0,No,16-30 km,2,4,0,Active
+EMP-0219,Operations,Mid,6.8,Band 2,6059.0,No,16-30 km,3,4,0,Active
+EMP-0220,Operations,Senior,8.4,Band 3,9322.0,No,16-30 km,2,3,0,Active
+EMP-0221,Human Resources,Mid,3.6,Band 2,6444.0,No,6-15 km,3,3,0,Active
+EMP-0222,Operations,Entry,2.1,Band 1,2879.0,No,30+ km,3,2,0,Active
+EMP-0223,Engineering,Senior,6.5,Band 3,9297.0,Yes,6-15 km,4,2,0,Active
+EMP-0224,Sales,Mid,1.9,Band 2,5846.0,No,30+ km,4,4,0,Active
+EMP-0225,Operations,Mid,1.1,Band 2,4950.0,No,6-15 km,3,4,0,Active
+EMP-0226,Engineering,Senior,6.3,Band 3,7035.0,Yes,16-30 km,4,4,0,Active
+EMP-0227,Sales,Entry,0.8,Band 1,3115.0,No,0-5 km,3,3,1,Left
+EMP-0228,Sales,Lead,8.9,Band 4,13624.0,Yes,16-30 km,2,3,0,Active
+EMP-0229,Sales,Entry,2.4,Band 1,3465.0,No,6-15 km,4,3,0,Active
+EMP-0230,Engineering,Senior,3.9,Band 3,9136.0,No,6-15 km,3,1,0,Active
+EMP-0231,Customer Support,Lead,4.1,Band 4,13320.0,No,16-30 km,3,3,0,Active
+EMP-0232,Engineering,Mid,3.1,Band 2,4679.0,No,6-15 km,3,3,1,Left
+EMP-0233,Customer Support,Entry,0.2,Band 1,3449.0,Yes,6-15 km,3,4,1,Left
+EMP-0234,Human Resources,Entry,1.2,Band 1,3757.0,No,16-30 km,2,2,1,Left
+EMP-0235,Customer Support,Mid,3.2,Band 2,4515.0,No,6-15 km,3,2,1,Left
+EMP-0236,Customer Support,Mid,2.4,Band 2,4615.0,No,6-15 km,4,3,0,Active
+EMP-0237,Operations,Mid,2.2,Band 2,5072.0,Yes,16-30 km,2,4,0,Active
+EMP-0238,Human Resources,Mid,2.7,Band 2,5155.0,No,0-5 km,2,4,0,Active
+EMP-0239,Finance,Mid,1.4,Band 2,5653.0,No,0-5 km,3,1,1,Left
+EMP-0240,Customer Support,Entry,5.0,Band 1,3903.0,No,6-15 km,3,2,0,Active
+EMP-0241,Customer Support,Mid,3.7,Band 2,4779.0,No,6-15 km,2,3,0,Active
+EMP-0242,Engineering,Mid,7.1,Band 2,5524.0,No,0-5 km,3,3,0,Active
+EMP-0243,Sales,Entry,0.7,Band 1,3962.0,Yes,16-30 km,4,3,1,Left
+EMP-0244,Engineering,Senior,6.9,Band 3,7424.0,Yes,6-15 km,2,3,0,Active
+EMP-0245,Customer Support,Senior,5.9,Band 3,6927.0,No,6-15 km,2,3,0,Active
+EMP-0246,Human Resources,Mid,3.6,Band 2,6480.0,No,6-15 km,2,2,0,Active
+EMP-0247,Finance,Senior,7.1,Band 3,9133.0,No,16-30 km,4,4,0,Active
+EMP-0248,Operations,Mid,1.2,Band 2,6447.0,No,6-15 km,2,3,0,Active
+EMP-0249,Engineering,Lead,7.2,Band 4,10862.0,Yes,16-30 km,2,4,0,Active
+EMP-0250,Engineering,Lead,5.1,Band 4,13385.0,No,30+ km,3,3,0,Active
+EMP-0251,Finance,Mid,7.7,Band 2,4575.0,No,6-15 km,3,3,0,Active
+EMP-0252,Engineering,Entry,5.0,Band 1,2948.0,No,0-5 km,3,3,0,Active
+EMP-0253,Finance,Senior,3.8,Band 3,9234.0,No,6-15 km,3,4,0,Active
+EMP-0254,Engineering,Mid,1.1,Band 2,6329.0,No,6-15 km,3,2,0,Active
+EMP-0255,Operations,Lead,2.5,Band 4,13660.0,No,30+ km,2,3,0,Active
+EMP-0256,Finance,Mid,1.8,Band 2,5108.0,No,6-15 km,3,2,0,Active
+EMP-0257,Customer Support,Senior,10.1,Band 3,7612.0,No,0-5 km,1,2,0,Active
+EMP-0258,Operations,Mid,3.6,Band 2,5383.0,No,0-5 km,3,3,0,Active
+EMP-0259,Customer Support,Senior,4.3,Band 3,7586.0,No,6-15 km,3,3,0,Active
+EMP-0260,Human Resources,Senior,5.1,Band 3,7338.0,Yes,0-5 km,4,4,0,Active
+EMP-0261,Sales,Entry,2.6,Band 1,3356.0,No,30+ km,3,3,0,Active
+EMP-0262,Operations,Senior,8.4,Band 3,7462.0,No,0-5 km,3,3,0,Active
+EMP-0263,Customer Support,Entry,2.8,Band 1,3134.0,No,30+ km,3,2,1,Left
+EMP-0264,Operations,Mid,3.9,Band 2,5859.0,No,16-30 km,3,2,0,Active
+EMP-0265,Finance,Senior,3.5,Band 3,8781.0,No,16-30 km,4,2,0,Active
+EMP-0266,Sales,Entry,1.1,Band 1,4047.0,No,6-15 km,3,3,0,Active
+EMP-0267,Operations,Mid,2.3,Band 2,6485.0,No,30+ km,3,3,1,Left
+EMP-0268,Sales,Mid,5.3,Band 2,4352.0,No,6-15 km,3,2,0,Active
+EMP-0269,Sales,Mid,4.7,Band 2,4318.0,No,6-15 km,3,3,0,Active
+EMP-0270,Finance,Senior,4.3,Band 3,9039.0,Yes,16-30 km,2,3,1,Left
+EMP-0271,Engineering,Entry,2.1,Band 1,2964.0,Yes,0-5 km,4,1,1,Left
+EMP-0272,Human Resources,Mid,3.7,Band 2,5939.0,No,30+ km,3,3,0,Active
+EMP-0273,Sales,Entry,1.7,Band 1,3073.0,No,0-5 km,2,2,0,Active
+EMP-0274,Sales,Mid,5.3,Band 2,6227.0,Yes,6-15 km,3,3,0,Active
+EMP-0275,Operations,Mid,1.9,Band 2,4439.0,Yes,16-30 km,3,3,1,Left
+EMP-0276,Engineering,Mid,3.4,Band 2,5102.0,No,6-15 km,2,3,0,Active
+EMP-0277,Customer Support,Mid,4.3,Band 2,5345.0,No,16-30 km,1,4,1,Left
+EMP-0278,Sales,Senior,4.8,Band 3,9475.0,Yes,6-15 km,3,4,0,Active
+EMP-0279,Customer Support,Mid,0.7,Band 2,4914.0,No,0-5 km,1,3,1,Left
+EMP-0280,Human Resources,Lead,13.6,Band 4,10304.0,Yes,0-5 km,3,2,0,Active
+EMP-0281,Sales,Mid,3.6,Band 2,5551.0,Yes,6-15 km,4,4,0,Active
+EMP-0282,Finance,Senior,5.0,Band 3,7980.0,No,0-5 km,2,3,0,Active
+EMP-0283,Customer Support,Entry,1.1,Band 1,3771.0,No,6-15 km,3,3,1,Left
+EMP-0284,Operations,Senior,7.9,Band 3,8844.0,Yes,0-5 km,3,4,0,Active
+EMP-0285,Operations,Senior,3.1,Band 3,7058.0,No,16-30 km,1,3,0,Active
+EMP-0286,Finance,Entry,3.9,Band 1,3660.0,Yes,30+ km,2,2,1,Left
+EMP-0287,Finance,Senior,5.6,Band 3,8138.0,No,16-30 km,3,2,0,Active
+EMP-0288,Sales,Senior,9.9,Band 3,9326.0,Yes,0-5 km,4,4,0,Active
+EMP-0289,Operations,Entry,3.1,Band 1,3729.0,Yes,16-30 km,3,2,1,Left
+EMP-0290,Operations,Lead,5.2,Band 4,10954.0,No,30+ km,3,3,0,Active
+EMP-0291,Engineering,Mid,3.7,Band 2,4969.0,No,6-15 km,3,4,0,Active
+EMP-0292,Sales,Entry,3.1,Band 1,3102.0,No,16-30 km,2,2,0,Active
+EMP-0293,Sales,Lead,7.0,Band 4,10761.0,No,0-5 km,1,4,0,Active
+EMP-0294,Customer Support,Mid,5.3,Band 2,5627.0,Yes,6-15 km,2,1,1,Left
+EMP-0295,Customer Support,Mid,1.5,Band 2,5623.0,No,6-15 km,3,4,0,Active
+EMP-0296,Engineering,Senior,5.3,Band 3,9040.0,No,30+ km,2,3,0,Active
+EMP-0297,Operations,Mid,1.2,Band 2,6095.0,No,30+ km,3,3,0,Active
+EMP-0298,Customer Support,Senior,6.5,Band 3,7457.0,No,0-5 km,3,3,0,Active
+EMP-0299,Customer Support,Senior,6.1,Band 3,8140.0,Yes,6-15 km,3,1,1,Left
+EMP-0300,Finance,Entry,1.3,Band 1,3161.0,Yes,16-30 km,3,3,0,Active
+EMP-0301,Customer Support,Entry,1.0,Band 1,4128.0,No,6-15 km,3,1,1,Left
+EMP-0302,Human Resources,Mid,1.4,Band 2,5139.0,Yes,0-5 km,2,3,0,Active
+EMP-0303,Sales,Mid,3.3,Band 2,4932.0,No,16-30 km,3,3,0,Active
+EMP-0304,Engineering,Senior,4.8,Band 3,8347.0,No,6-15 km,3,3,0,Active
+EMP-0305,Sales,Entry,3.7,Band 1,3900.0,Yes,0-5 km,3,2,0,Active
+EMP-0306,Customer Support,Senior,1.7,Band 3,8297.0,No,16-30 km,3,2,0,Active
+EMP-0307,Operations,Lead,7.8,Band 4,10848.0,No,6-15 km,3,4,0,Active
+EMP-0308,Finance,Senior,3.6,Band 3,7585.0,Yes,30+ km,3,2,1,Left
+EMP-0309,Sales,Lead,4.4,Band 4,12674.0,No,0-5 km,4,3,0,Active
+EMP-0310,Customer Support,Mid,4.3,Band 2,6178.0,No,30+ km,3,3,0,Active
+EMP-0311,Engineering,Mid,2.7,Band 2,4545.0,No,16-30 km,3,1,0,Active
+EMP-0312,Engineering,Entry,2.4,Band 1,3503.0,No,0-5 km,3,4,0,Active
+EMP-0313,Customer Support,Entry,0.3,Band 1,3985.0,Yes,0-5 km,3,3,0,Active
+EMP-0314,Engineering,Senior,11.8,Band 3,8322.0,No,0-5 km,3,1,0,Active
+EMP-0315,Finance,Mid,5.0,Band 2,5349.0,No,0-5 km,3,1,1,Left
+EMP-0316,Engineering,Mid,2.1,Band 2,5839.0,Yes,0-5 km,3,2,0,Active
+EMP-0317,Engineering,Senior,1.5,Band 3,8801.0,Yes,0-5 km,4,3,0,Active
+EMP-0318,Engineering,Mid,4.0,Band 2,4338.0,No,0-5 km,2,2,0,Active
+EMP-0319,Engineering,Mid,2.2,Band 2,6357.0,No,0-5 km,3,3,0,Active
+EMP-0320,Sales,Mid,3.0,Band 2,4533.0,No,0-5 km,3,1,0,Active
+EMP-0321,Operations,Mid,4.0,Band 2,5616.0,No,0-5 km,3,3,0,Active
+EMP-0322,Sales,Mid,3.5,Band 2,5725.0,No,16-30 km,2,2,0,Active
+EMP-0323,Operations,Lead,9.6,Band 4,10290.0,No,6-15 km,2,4,0,Active
+EMP-0324,Operations,Senior,5.7,Band 3,8258.0,No,6-15 km,3,4,0,Active
+EMP-0325,Finance,Senior,8.3,Band 3,6923.0,No,16-30 km,2,3,0,Active
+EMP-0326,Sales,Mid,0.7,Band 2,5344.0,No,30+ km,2,3,0,Active
+EMP-0327,Operations,Mid,4.2,Band 2,5989.0,No,6-15 km,1,4,0,Active
+EMP-0328,Customer Support,Mid,3.2,Band 2,5228.0,Yes,0-5 km,3,2,0,Active
+EMP-0329,Human Resources,Mid,3.1,Band 2,6116.0,Yes,0-5 km,2,3,0,Active
+EMP-0330,Engineering,Mid,3.3,Band 2,5752.0,No,30+ km,3,3,0,Active
+EMP-0331,Sales,Mid,1.9,Band 2,4323.0,No,16-30 km,2,4,0,Active
+EMP-0332,Sales,Mid,2.9,Band 2,4773.0,No,16-30 km,3,2,0,Active
+EMP-0333,Customer Support,Entry,3.9,Band 1,3020.0,Yes,16-30 km,2,3,1,Left
+EMP-0334,Customer Support,Senior,5.1,Band 3,8287.0,Yes,16-30 km,1,3,1,Left
+EMP-0335,Customer Support,Mid,1.1,Band 2,4549.0,Yes,16-30 km,3,4,0,Active
+EMP-0336,Engineering,Lead,12.8,Band 4,10184.0,Yes,16-30 km,4,3,0,Active
+EMP-0337,Sales,Senior,3.2,Band 3,6846.0,No,6-15 km,4,3,0,Active
+EMP-0338,Human Resources,Senior,6.0,Band 3,8766.0,No,6-15 km,2,4,0,Active
+EMP-0339,Engineering,Mid,2.2,Band 2,6245.0,No,16-30 km,3,1,0,Active
+EMP-0340,Sales,Mid,4.1,Band 2,5598.0,No,16-30 km,3,3,0,Active
+EMP-0341,Engineering,Senior,2.9,Band 3,9488.0,No,30+ km,3,3,0,Active
+EMP-0342,Customer Support,Lead,4.6,Band 4,13750.0,Yes,0-5 km,3,2,1,Left
+EMP-0343,Sales,Senior,6.8,Band 3,7595.0,No,30+ km,4,3,0,Active
+EMP-0344,Operations,Lead,16.2,Band 4,10661.0,No,16-30 km,2,3,0,Active
+EMP-0345,Operations,Entry,0.9,Band 1,3421.0,No,16-30 km,2,4,0,Active
+EMP-0346,Operations,Mid,2.5,Band 2,4829.0,Yes,16-30 km,3,4,0,Active
+EMP-0347,Engineering,Lead,8.1,Band 4,11931.0,No,6-15 km,4,3,0,Active
+EMP-0348,Customer Support,Entry,1.7,Band 1,3591.0,No,6-15 km,2,2,0,Active
+EMP-0349,Finance,Entry,4.5,Band 1,4063.0,No,16-30 km,3,4,0,Active
+EMP-0350,Engineering,Mid,8.2,Band 2,4530.0,Yes,30+ km,3,1,0,Active
+EMP-0351,Operations,Mid,8.9,Band 2,5314.0,Yes,6-15 km,3,3,0,Active
+EMP-0352,Finance,Lead,7.6,Band 4,13744.0,No,6-15 km,1,1,0,Active
+EMP-0353,Sales,Senior,13.1,Band 3,9061.0,No,6-15 km,4,2,0,Active
+EMP-0354,Sales,Mid,8.1,Band 2,5581.0,Yes,16-30 km,2,2,0,Active
+EMP-0355,Human Resources,Mid,5.5,Band 2,4958.0,Yes,16-30 km,1,2,1,Left
+EMP-0356,Sales,Senior,5.7,Band 3,8078.0,No,6-15 km,4,2,0,Active
+EMP-0357,Engineering,Mid,10.0,Band 2,4617.0,Yes,30+ km,3,3,1,Left
+EMP-0358,Operations,Mid,6.7,Band 2,6143.0,No,16-30 km,3,3,1,Left
+EMP-0359,Engineering,Mid,3.5,Band 2,5124.0,Yes,6-15 km,2,3,0,Active
+EMP-0360,Sales,Senior,14.7,Band 3,8388.0,No,16-30 km,2,4,0,Active
+EMP-0361,Operations,Mid,4.5,Band 2,4927.0,No,16-30 km,4,3,0,Active
+EMP-0362,Sales,Mid,3.0,Band 2,5900.0,No,0-5 km,3,2,1,Left
+EMP-0363,Human Resources,Lead,10.2,Band 4,11824.0,No,16-30 km,3,2,0,Active
+EMP-0364,Operations,Entry,1.5,Band 1,3958.0,No,6-15 km,2,3,0,Active
+EMP-0365,Sales,Mid,2.1,Band 2,4710.0,Yes,16-30 km,4,3,1,Left
+EMP-0366,Engineering,Mid,6.1,Band 2,5254.0,No,16-30 km,2,3,0,Active
+EMP-0367,Sales,Mid,4.8,Band 2,5988.0,No,0-5 km,3,3,0,Active
+EMP-0368,Engineering,Mid,1.1,Band 2,4385.0,No,6-15 km,1,3,0,Active
+EMP-0369,Operations,Entry,0.2,Band 1,3043.0,No,0-5 km,3,1,0,Active
+EMP-0370,Human Resources,Entry,1.5,Band 1,4144.0,No,0-5 km,2,1,1,Left
+EMP-0371,Finance,Mid,4.6,Band 2,4318.0,Yes,0-5 km,3,3,0,Active
+EMP-0372,Human Resources,Lead,6.1,Band 4,12285.0,No,16-30 km,2,4,0,Active
+EMP-0373,Sales,Senior,2.8,Band 3,8421.0,No,30+ km,3,2,1,Left
+EMP-0374,Engineering,Lead,4.6,Band 4,12817.0,Yes,16-30 km,2,2,0,Active
+EMP-0375,Human Resources,Mid,2.0,Band 2,4550.0,No,16-30 km,1,4,0,Active
+EMP-0376,Operations,Mid,4.4,Band 2,5805.0,Yes,30+ km,3,3,0,Active
+EMP-0377,Human Resources,Lead,11.5,Band 4,12309.0,No,30+ km,3,3,0,Active
+EMP-0378,Finance,Lead,12.1,Band 4,11360.0,Yes,16-30 km,3,4,0,Active
+EMP-0379,Sales,Entry,0.5,Band 1,3716.0,No,6-15 km,4,1,0,Active
+EMP-0380,Operations,Entry,1.4,Band 1,3020.0,Yes,6-15 km,3,4,0,Active
+EMP-0381,Finance,Entry,2.5,Band 1,3209.0,No,6-15 km,3,3,0,Active
+EMP-0382,Operations,Senior,7.3,Band 3,9126.0,No,0-5 km,1,4,0,Active
+EMP-0383,Engineering,Entry,3.2,Band 1,3222.0,No,6-15 km,2,2,0,Active
+EMP-0384,Sales,Senior,9.5,Band 3,6954.0,Yes,6-15 km,3,3,0,Active
+EMP-0385,Sales,Mid,3.4,Band 2,6157.0,No,0-5 km,3,3,1,Left
+EMP-0386,Customer Support,Entry,4.2,Band 1,3274.0,Yes,16-30 km,2,3,0,Active
+EMP-0387,Customer Support,Entry,0.4,Band 1,4120.0,No,0-5 km,4,2,1,Left
+EMP-0388,Customer Support,Entry,0.6,Band 1,3734.0,No,0-5 km,4,3,0,Active
+EMP-0389,Operations,Senior,3.6,Band 3,8099.0,Yes,16-30 km,2,3,1,Left
+EMP-0390,Engineering,Mid,7.3,Band 2,5555.0,Yes,30+ km,1,3,1,Left
+EMP-0391,Engineering,Mid,6.1,Band 2,5471.0,No,30+ km,4,2,0,Active
+EMP-0392,Human Resources,Mid,4.9,Band 2,6081.0,No,16-30 km,3,2,0,Active
+EMP-0393,Engineering,Lead,17.9,Band 4,11131.0,No,0-5 km,4,4,0,Active
+EMP-0394,Sales,Senior,3.0,Band 3,7207.0,No,16-30 km,3,2,0,Active
+EMP-0395,Engineering,Mid,8.2,Band 2,4885.0,No,16-30 km,2,3,0,Active
+EMP-0396,Finance,Lead,7.5,Band 4,12945.0,Yes,0-5 km,1,3,0,Active
+EMP-0397,Customer Support,Lead,15.9,Band 4,11580.0,No,16-30 km,2,3,0,Active
+EMP-0398,Customer Support,Mid,2.2,Band 2,4866.0,No,16-30 km,1,2,1,Left
+EMP-0399,Engineering,Entry,0.4,Band 1,3158.0,No,0-5 km,3,3,0,Active
+EMP-0400,Engineering,Senior,9.4,Band 3,7091.0,No,30+ km,4,3,0,Active
+EMP-0401,Customer Support,Senior,15.7,Band 3,6936.0,No,16-30 km,3,3,0,Active
+EMP-0402,Sales,Senior,2.6,Band 3,8091.0,Yes,6-15 km,3,3,0,Active
+EMP-0403,Operations,Entry,0.2,Band 1,3122.0,No,16-30 km,3,2,1,Left
+EMP-0404,Engineering,Entry,1.6,Band 1,3796.0,Yes,6-15 km,2,3,0,Active
+EMP-0405,Human Resources,Mid,2.3,Band 2,6019.0,No,30+ km,2,3,1,Left
+EMP-0406,Operations,Mid,3.0,Band 2,4730.0,No,16-30 km,1,4,0,Active
+EMP-0407,Operations,Senior,6.8,Band 3,7135.0,No,0-5 km,2,1,0,Active
+EMP-0408,Customer Support,Mid,3.1,Band 2,4739.0,No,0-5 km,3,4,0,Active
+EMP-0409,Sales,Mid,4.3,Band 2,6160.0,No,30+ km,3,3,1,Left
+EMP-0410,Operations,Senior,9.7,Band 3,7459.0,Yes,6-15 km,3,3,0,Active
+EMP-0411,Human Resources,Mid,2.5,Band 2,5300.0,No,0-5 km,1,4,0,Active
+EMP-0412,Customer Support,Entry,1.6,Band 1,2953.0,Yes,16-30 km,3,4,0,Active
+EMP-0413,Operations,Entry,2.5,Band 1,3514.0,No,6-15 km,2,3,0,Active
+EMP-0414,Engineering,Entry,5.0,Band 1,2936.0,Yes,0-5 km,1,4,1,Left
+EMP-0415,Engineering,Senior,4.1,Band 3,6979.0,Yes,16-30 km,3,1,0,Active
+EMP-0416,Engineering,Senior,4.9,Band 3,7872.0,Yes,0-5 km,3,2,1,Left
+EMP-0417,Human Resources,Senior,7.3,Band 3,9495.0,Yes,0-5 km,2,2,0,Active
+EMP-0418,Sales,Senior,6.0,Band 3,7165.0,No,6-15 km,2,3,0,Active
+EMP-0419,Operations,Mid,6.5,Band 2,4323.0,Yes,0-5 km,3,2,0,Active
+EMP-0420,Finance,Entry,3.6,Band 1,3966.0,No,6-15 km,3,2,0,Active
+EMP-0421,Finance,Mid,2.7,Band 2,5277.0,No,16-30 km,4,1,0,Active
+EMP-0422,Customer Support,Senior,3.3,Band 3,6856.0,No,0-5 km,3,2,0,Active
+EMP-0423,Operations,Mid,1.9,Band 2,5652.0,No,0-5 km,3,3,0,Active
+EMP-0424,Customer Support,Entry,0.5,Band 1,3677.0,No,16-30 km,2,3,0,Active
+EMP-0425,Engineering,Entry,0.8,Band 1,3946.0,No,0-5 km,3,4,0,Active
+EMP-0426,Sales,Mid,2.5,Band 2,6345.0,No,0-5 km,2,3,0,Active
+EMP-0427,Customer Support,Mid,1.4,Band 2,5476.0,No,0-5 km,2,3,0,Active
+EMP-0428,Finance,Senior,5.4,Band 3,6968.0,Yes,6-15 km,3,2,0,Active
+EMP-0429,Operations,Entry,1.4,Band 1,3142.0,No,0-5 km,1,3,0,Active
+EMP-0430,Engineering,Mid,1.9,Band 2,6254.0,No,16-30 km,3,2,0,Active
+EMP-0431,Human Resources,Entry,0.7,Band 1,4198.0,No,0-5 km,2,3,1,Left
+EMP-0432,Engineering,Entry,2.0,Band 1,3612.0,Yes,6-15 km,1,1,1,Left
+EMP-0433,Operations,Entry,1.3,Band 1,4135.0,No,6-15 km,4,3,0,Active
+EMP-0434,Human Resources,Mid,6.9,Band 2,4326.0,No,6-15 km,3,4,1,Left
+EMP-0435,Engineering,Mid,2.8,Band 2,6143.0,No,0-5 km,3,3,0,Active
+EMP-0436,Engineering,Mid,3.8,Band 2,5977.0,No,6-15 km,4,3,0,Active
+EMP-0437,Finance,Mid,5.7,Band 2,4882.0,No,16-30 km,3,4,0,Active
+EMP-0438,Finance,Mid,3.1,Band 2,5832.0,Yes,6-15 km,3,4,0,Active
+EMP-0439,Customer Support,Mid,1.9,Band 2,4955.0,Yes,6-15 km,3,4,1,Left
+EMP-0440,Operations,Mid,1.8,Band 2,5287.0,No,0-5 km,4,2,0,Active
+EMP-0441,Operations,Mid,2.0,Band 2,6064.0,Yes,6-15 km,1,2,1,Left
+EMP-0442,Finance,Lead,9.9,Band 4,12784.0,Yes,16-30 km,2,3,0,Active
+EMP-0443,Sales,Mid,6.1,Band 2,5560.0,No,0-5 km,2,2,0,Active
+EMP-0444,Engineering,Lead,2.5,Band 4,11954.0,No,6-15 km,2,2,0,Active
+EMP-0445,Customer Support,Mid,2.7,Band 2,5526.0,No,0-5 km,1,4,0,Active
+EMP-0446,Sales,Mid,1.8,Band 2,4707.0,No,16-30 km,3,1,0,Active
+EMP-0447,Engineering,Entry,1.7,Band 1,4172.0,No,6-15 km,3,4,1,Left
+EMP-0448,Sales,Entry,0.2,Band 1,4146.0,No,0-5 km,3,2,0,Active
+EMP-0449,Sales,Lead,8.0,Band 4,12291.0,No,6-15 km,4,4,0,Active
+EMP-0450,Sales,Mid,0.9,Band 2,5608.0,Yes,0-5 km,4,3,1,Left
+EMP-0451,Operations,Entry,0.2,Band 1,3404.0,No,0-5 km,3,2,0,Active
+EMP-0452,Finance,Senior,2.5,Band 3,8466.0,No,0-5 km,4,2,0,Active
+EMP-0453,Human Resources,Entry,1.6,Band 1,3276.0,No,16-30 km,3,3,0,Active
+EMP-0454,Human Resources,Lead,13.1,Band 4,12447.0,No,6-15 km,2,4,0,Active
+EMP-0455,Customer Support,Entry,1.4,Band 1,3608.0,Yes,0-5 km,2,4,0,Active
+EMP-0456,Operations,Mid,5.9,Band 2,4738.0,Yes,0-5 km,3,3,0,Active
+EMP-0457,Engineering,Entry,3.0,Band 1,3784.0,No,6-15 km,1,4,0,Active
+EMP-0458,Customer Support,Entry,1.1,Band 1,4097.0,Yes,6-15 km,4,1,1,Left
+EMP-0459,Sales,Mid,4.0,Band 2,6437.0,No,6-15 km,2,2,0,Active
+EMP-0460,Finance,Mid,5.6,Band 2,4700.0,Yes,16-30 km,2,2,0,Active
+EMP-0461,Sales,Entry,0.9,Band 1,3079.0,No,6-15 km,1,3,0,Active
+EMP-0462,Human Resources,Senior,8.8,Band 3,8769.0,No,0-5 km,2,3,0,Active
+EMP-0463,Human Resources,Mid,0.7,Band 2,4966.0,No,0-5 km,3,3,0,Active
+EMP-0464,Sales,Mid,3.5,Band 2,5669.0,Yes,6-15 km,2,4,1,Left
+EMP-0465,Engineering,Entry,0.9,Band 1,3816.0,Yes,0-5 km,4,4,0,Active
+EMP-0466,Sales,Lead,19.7,Band 4,11308.0,Yes,0-5 km,3,4,0,Active
+EMP-0467,Engineering,Entry,0.6,Band 1,3072.0,Yes,6-15 km,3,3,0,Active
+EMP-0468,Operations,Lead,6.6,Band 4,10629.0,No,16-30 km,2,2,0,Active
+EMP-0469,Finance,Senior,2.2,Band 3,6854.0,No,0-5 km,3,4,0,Active
+EMP-0470,Operations,Senior,9.4,Band 3,8477.0,No,6-15 km,3,3,0,Active
+EMP-0471,Operations,Mid,3.1,Band 2,4603.0,Yes,30+ km,3,1,1,Left
+EMP-0472,Engineering,Mid,3.4,Band 2,6164.0,Yes,6-15 km,3,1,0,Active
+EMP-0473,Sales,Mid,2.2,Band 2,5802.0,No,16-30 km,4,4,0,Active
+EMP-0474,Sales,Entry,0.8,Band 1,4156.0,Yes,6-15 km,3,1,1,Left
+EMP-0475,Operations,Lead,8.7,Band 4,10147.0,No,30+ km,3,3,0,Active
+EMP-0476,Operations,Mid,7.5,Band 2,4395.0,No,6-15 km,3,4,0,Active
+EMP-0477,Finance,Entry,1.6,Band 1,2806.0,No,0-5 km,4,3,0,Active
+EMP-0478,Customer Support,Entry,1.9,Band 1,3918.0,No,6-15 km,3,4,1,Left
+EMP-0479,Engineering,Mid,1.7,Band 2,6138.0,No,30+ km,3,2,0,Active
+EMP-0480,Operations,Mid,2.2,Band 2,5053.0,No,30+ km,4,3,1,Left
+EMP-0481,Human Resources,Mid,6.2,Band 2,4701.0,No,0-5 km,4,2,0,Active
+EMP-0482,Finance,Entry,0.2,Band 1,3808.0,No,30+ km,2,3,0,Active
+EMP-0483,Sales,Mid,6.3,Band 2,4410.0,Yes,6-15 km,3,4,0,Active
+EMP-0484,Engineering,Mid,2.0,Band 2,6246.0,No,0-5 km,3,2,0,Active
+EMP-0485,Human Resources,Mid,5.4,Band 2,6054.0,No,0-5 km,4,2,0,Active
+EMP-0486,Engineering,Mid,1.5,Band 2,6352.0,No,30+ km,2,2,0,Active
+EMP-0487,Customer Support,Senior,2.7,Band 3,7097.0,Yes,6-15 km,3,4,1,Left
+EMP-0488,Engineering,Entry,0.4,Band 1,4162.0,No,0-5 km,2,3,0,Active
+EMP-0489,Engineering,Mid,6.5,Band 2,4688.0,Yes,6-15 km,2,1,1,Left
+EMP-0490,Engineering,Senior,5.1,Band 3,8640.0,No,0-5 km,1,2,0,Active
+EMP-0491,Operations,Senior,11.0,Band 3,7351.0,No,6-15 km,3,3,0,Active
+EMP-0492,Engineering,Senior,4.9,Band 3,9353.0,No,16-30 km,3,2,0,Active
+EMP-0493,Finance,Mid,5.6,Band 2,4668.0,No,16-30 km,4,2,0,Active
+EMP-0494,Operations,Lead,9.5,Band 4,13280.0,Yes,0-5 km,3,3,0,Active
+EMP-0495,Human Resources,Senior,8.0,Band 3,8129.0,No,6-15 km,3,3,0,Active
+EMP-0496,Sales,Mid,2.1,Band 2,5857.0,No,0-5 km,3,1,1,Left
+EMP-0497,Sales,Entry,1.3,Band 1,3064.0,No,6-15 km,4,4,0,Active
+EMP-0498,Customer Support,Mid,7.5,Band 2,5471.0,No,16-30 km,3,3,0,Active
+EMP-0499,Sales,Mid,10.0,Band 2,5937.0,No,6-15 km,2,3,0,Active
+EMP-0500,Finance,Mid,3.1,Band 2,5265.0,Yes,0-5 km,3,1,0,Active
+EMP-0501,Finance,Mid,1.2,Band 2,4586.0,No,6-15 km,3,3,0,Active
+EMP-0502,Operations,Lead,5.3,Band 4,12717.0,No,0-5 km,3,3,0,Active
+EMP-0503,Customer Support,Entry,3.7,Band 1,3012.0,No,16-30 km,2,2,0,Active
+EMP-0504,Sales,Senior,8.7,Band 3,7075.0,No,16-30 km,3,4,0,Active
+EMP-0505,Sales,Entry,1.1,Band 1,3422.0,No,6-15 km,1,3,1,Left
+EMP-0506,Engineering,Senior,8.2,Band 3,8102.0,No,0-5 km,3,3,0,Active
+EMP-0507,Finance,Mid,0.9,Band 2,4780.0,No,6-15 km,2,3,0,Active
+EMP-0508,Engineering,Mid,4.2,Band 2,4619.0,No,16-30 km,3,3,0,Active
+EMP-0509,Engineering,Senior,4.8,Band 3,8046.0,No,6-15 km,3,3,0,Active
+EMP-0510,Human Resources,Entry,2.1,Band 1,3394.0,Yes,16-30 km,3,3,0,Active
+EMP-0511,Sales,Mid,3.0,Band 2,6292.0,No,30+ km,3,2,0,Active
+EMP-0512,Operations,Entry,4.2,Band 1,3477.0,No,6-15 km,3,3,0,Active
+EMP-0513,Sales,Entry,1.7,Band 1,3862.0,Yes,6-15 km,3,1,1,Left
+EMP-0514,Engineering,Mid,1.0,Band 2,6058.0,No,30+ km,3,3,0,Active
+EMP-0515,Operations,Mid,2.3,Band 2,4863.0,No,30+ km,4,2,0,Active
+EMP-0516,Finance,Mid,7.9,Band 2,6172.0,No,6-15 km,3,3,1,Left
+EMP-0517,Operations,Senior,4.2,Band 3,7595.0,Yes,0-5 km,4,2,0,Active
+EMP-0518,Customer Support,Senior,8.6,Band 3,8001.0,No,6-15 km,3,4,0,Active
+EMP-0519,Finance,Entry,0.3,Band 1,2872.0,No,30+ km,3,3,0,Active
+EMP-0520,Engineering,Senior,4.8,Band 3,7366.0,No,30+ km,4,3,0,Active
+EMP-0521,Sales,Mid,1.5,Band 2,4493.0,No,0-5 km,4,4,0,Active
+EMP-0522,Operations,Mid,1.1,Band 2,5938.0,No,0-5 km,3,3,0,Active
+EMP-0523,Sales,Mid,1.8,Band 2,6208.0,No,16-30 km,4,4,1,Left
+EMP-0524,Sales,Mid,4.4,Band 2,4962.0,Yes,30+ km,1,4,1,Left
+EMP-0525,Finance,Mid,3.9,Band 2,4384.0,Yes,16-30 km,2,1,1,Left
+EMP-0526,Customer Support,Senior,3.9,Band 3,8034.0,Yes,0-5 km,2,4,0,Active
+EMP-0527,Finance,Entry,0.9,Band 1,3552.0,No,6-15 km,4,1,0,Active
+EMP-0528,Operations,Lead,6.8,Band 4,10115.0,Yes,6-15 km,3,3,0,Active
+EMP-0529,Sales,Senior,16.0,Band 3,7249.0,No,6-15 km,2,2,1,Left
+EMP-0530,Engineering,Entry,0.2,Band 1,3528.0,No,30+ km,3,3,0,Active
+EMP-0531,Customer Support,Entry,1.5,Band 1,4038.0,No,0-5 km,4,1,0,Active
+EMP-0532,Operations,Mid,2.3,Band 2,4426.0,Yes,6-15 km,2,4,1,Left
+EMP-0533,Sales,Mid,8.7,Band 2,5456.0,No,6-15 km,3,4,0,Active
+EMP-0534,Engineering,Lead,7.8,Band 4,10269.0,No,30+ km,4,2,1,Left
+EMP-0535,Sales,Mid,1.8,Band 2,6052.0,Yes,0-5 km,3,3,0,Active
+EMP-0536,Operations,Senior,5.1,Band 3,8642.0,No,0-5 km,1,3,0,Active
+EMP-0537,Engineering,Mid,2.5,Band 2,6343.0,No,6-15 km,3,1,0,Active
+EMP-0538,Customer Support,Senior,3.9,Band 3,7246.0,No,16-30 km,4,3,0,Active
+EMP-0539,Operations,Senior,6.0,Band 3,7985.0,Yes,0-5 km,4,3,0,Active
+EMP-0540,Sales,Mid,2.8,Band 2,5187.0,No,6-15 km,4,3,0,Active
+EMP-0541,Operations,Senior,2.1,Band 3,8876.0,No,6-15 km,4,3,0,Active
+EMP-0542,Engineering,Mid,5.0,Band 2,5242.0,Yes,30+ km,3,4,0,Active
+EMP-0543,Finance,Senior,6.0,Band 3,7745.0,No,0-5 km,4,4,0,Active
+EMP-0544,Engineering,Mid,2.1,Band 2,4619.0,Yes,6-15 km,3,3,0,Active
+EMP-0545,Operations,Senior,2.7,Band 3,7131.0,No,6-15 km,3,4,0,Active
+EMP-0546,Engineering,Entry,1.0,Band 1,3375.0,No,16-30 km,1,1,1,Left
+EMP-0547,Sales,Senior,5.3,Band 3,9347.0,Yes,6-15 km,4,3,0,Active
+EMP-0548,Customer Support,Senior,6.1,Band 3,7487.0,No,0-5 km,2,2,0,Active
+EMP-0549,Sales,Senior,4.5,Band 3,8879.0,No,0-5 km,3,4,0,Active
+EMP-0550,Operations,Mid,5.0,Band 2,6369.0,No,0-5 km,2,3,0,Active
+EMP-0551,Engineering,Entry,0.8,Band 1,3996.0,No,6-15 km,2,2,0,Active
+EMP-0552,Finance,Senior,9.8,Band 3,9186.0,No,0-5 km,2,4,0,Active
+EMP-0553,Human Resources,Mid,5.8,Band 2,5831.0,No,16-30 km,1,1,1,Left
+EMP-0554,Operations,Mid,2.3,Band 2,6365.0,No,6-15 km,3,1,0,Active
+EMP-0555,Engineering,Mid,0.8,Band 2,5477.0,No,16-30 km,3,3,0,Active
+EMP-0556,Customer Support,Senior,2.2,Band 3,7592.0,No,0-5 km,3,1,0,Active
+EMP-0557,Operations,Entry,0.8,Band 1,2805.0,Yes,30+ km,3,3,1,Left
+EMP-0558,Engineering,Mid,5.6,Band 2,6457.0,Yes,0-5 km,3,3,0,Active
+EMP-0559,Finance,Entry,0.7,Band 1,4167.0,No,30+ km,3,3,0,Active
+EMP-0560,Operations,Mid,3.7,Band 2,6020.0,No,16-30 km,2,2,1,Left
+EMP-0561,Human Resources,Senior,1.5,Band 3,7389.0,No,6-15 km,3,3,0,Active
+EMP-0562,Sales,Mid,6.2,Band 2,4670.0,No,16-30 km,3,2,1,Left
+EMP-0563,Customer Support,Entry,0.9,Band 1,3485.0,Yes,6-15 km,4,4,1,Left
+EMP-0564,Engineering,Senior,5.7,Band 3,8795.0,No,6-15 km,4,3,0,Active
+EMP-0565,Customer Support,Mid,9.0,Band 2,6265.0,No,6-15 km,4,1,0,Active
+EMP-0566,Engineering,Mid,2.5,Band 2,5326.0,No,6-15 km,4,3,0,Active
+EMP-0567,Operations,Entry,1.6,Band 1,3020.0,No,6-15 km,4,4,1,Left
+EMP-0568,Engineering,Mid,5.8,Band 2,4867.0,Yes,0-5 km,3,3,1,Left
+EMP-0569,Operations,Mid,3.6,Band 2,5148.0,Yes,0-5 km,3,2,1,Left
+EMP-0570,Operations,Senior,4.1,Band 3,9002.0,No,16-30 km,3,3,0,Active
+EMP-0571,Operations,Senior,13.9,Band 3,7454.0,Yes,16-30 km,3,2,0,Active
+EMP-0572,Operations,Mid,7.4,Band 2,5750.0,No,6-15 km,1,2,0,Active
+EMP-0573,Operations,Senior,7.6,Band 3,7177.0,No,0-5 km,4,1,0,Active
+EMP-0574,Engineering,Mid,1.5,Band 2,5166.0,No,0-5 km,2,2,0,Active
+EMP-0575,Sales,Lead,13.7,Band 4,10602.0,No,6-15 km,2,3,0,Active
+EMP-0576,Human Resources,Entry,2.6,Band 1,4033.0,No,0-5 km,3,3,0,Active
+EMP-0577,Engineering,Mid,2.7,Band 2,5182.0,No,6-15 km,4,3,0,Active
+EMP-0578,Operations,Mid,7.7,Band 2,5206.0,No,30+ km,3,2,0,Active
+EMP-0579,Customer Support,Lead,9.6,Band 4,13372.0,No,30+ km,3,2,0,Active
+EMP-0580,Sales,Mid,1.2,Band 2,6086.0,No,16-30 km,2,3,0,Active
+EMP-0581,Operations,Senior,13.6,Band 3,7023.0,Yes,0-5 km,3,3,0,Active
+EMP-0582,Operations,Entry,0.6,Band 1,3610.0,Yes,30+ km,3,3,0,Active
+EMP-0583,Sales,Entry,2.2,Band 1,3628.0,Yes,16-30 km,4,2,0,Active
+EMP-0584,Customer Support,Entry,2.6,Band 1,3706.0,No,30+ km,2,3,0,Active
+EMP-0585,Sales,Mid,3.4,Band 2,4326.0,Yes,30+ km,1,1,1,Left
+EMP-0586,Engineering,Mid,2.8,Band 2,6073.0,Yes,30+ km,2,3,1,Left
+EMP-0587,Engineering,Mid,2.6,Band 2,5050.0,No,6-15 km,3,3,0,Active
+EMP-0588,Human Resources,Senior,5.2,Band 3,8118.0,No,0-5 km,3,4,0,Active
+EMP-0589,Finance,Entry,1.4,Band 1,3376.0,No,0-5 km,4,3,0,Active
+EMP-0590,Operations,Entry,0.2,Band 1,3159.0,Yes,0-5 km,2,3,1,Left
+EMP-0591,Engineering,Senior,4.8,Band 3,9343.0,No,6-15 km,4,3,0,Active
+EMP-0592,Engineering,Mid,10.0,Band 2,5915.0,Yes,6-15 km,4,2,0,Active
+EMP-0593,Finance,Senior,4.5,Band 3,7531.0,No,0-5 km,4,3,0,Active
+EMP-0594,Human Resources,Entry,1.1,Band 1,4148.0,No,30+ km,3,3,1,Left
+EMP-0595,Operations,Mid,2.6,Band 2,4911.0,No,0-5 km,4,1,0,Active
+EMP-0596,Engineering,Mid,1.9,Band 2,6488.0,No,0-5 km,2,2,0,Active
+EMP-0597,Engineering,Senior,14.5,Band 3,9169.0,No,6-15 km,3,3,0,Active
+EMP-0598,Customer Support,Entry,4.2,Band 1,3184.0,Yes,16-30 km,4,3,0,Active
+EMP-0599,Operations,Mid,1.1,Band 2,5651.0,Yes,0-5 km,1,3,0,Active
+EMP-0600,Human Resources,Entry,1.6,Band 1,4161.0,No,0-5 km,2,3,0,Active
+EMP-0601,Operations,Entry,0.5,Band 1,3414.0,Yes,6-15 km,1,1,1,Left
+EMP-0602,Customer Support,Senior,4.2,Band 3,8179.0,No,30+ km,3,3,0,Active
+EMP-0603,Human Resources,Lead,5.7,Band 4,13050.0,No,0-5 km,1,3,1,Left
+EMP-0604,Engineering,Mid,0.5,Band 2,4907.0,No,0-5 km,3,2,0,Active
+EMP-0605,Human Resources,Senior,3.3,Band 3,8370.0,No,0-5 km,1,3,0,Active
+EMP-0606,Finance,Mid,5.8,Band 2,5408.0,No,16-30 km,4,1,0,Active
+EMP-0607,Operations,Mid,6.3,Band 2,4349.0,Yes,30+ km,1,3,0,Active
+EMP-0608,Operations,Senior,5.6,Band 3,7360.0,No,6-15 km,3,3,0,Active
+EMP-0609,Operations,Senior,4.7,Band 3,8106.0,No,30+ km,3,4,0,Active
+EMP-0610,Engineering,Mid,2.1,Band 2,6127.0,No,0-5 km,4,3,0,Active
+EMP-0611,Finance,Mid,7.6,Band 2,4328.0,No,6-15 km,2,4,0,Active
+EMP-0612,Engineering,Mid,5.7,Band 2,6217.0,Yes,30+ km,4,3,1,Left
+EMP-0613,Operations,Mid,8.7,Band 2,4441.0,No,30+ km,3,3,0,Active
+EMP-0614,Operations,Senior,11.7,Band 3,7529.0,No,0-5 km,1,4,0,Active
+EMP-0615,Engineering,Mid,2.5,Band 2,6056.0,No,6-15 km,3,3,0,Active
+EMP-0616,Sales,Senior,6.9,Band 3,7672.0,No,30+ km,2,3,0,Active
+EMP-0617,Customer Support,Mid,10.0,Band 2,4329.0,No,6-15 km,3,4,0,Active
+EMP-0618,Operations,Mid,1.7,Band 2,5384.0,No,30+ km,2,3,0,Active
+EMP-0619,Customer Support,Senior,4.1,Band 3,8040.0,No,30+ km,3,3,0,Active
+EMP-0620,Operations,Senior,7.7,Band 3,8343.0,No,30+ km,2,4,0,Active
+EMP-0621,Engineering,Lead,7.7,Band 4,13481.0,No,6-15 km,2,2,0,Active
+EMP-0622,Operations,Senior,7.3,Band 3,8864.0,No,6-15 km,3,4,0,Active
+EMP-0623,Customer Support,Mid,10.0,Band 2,6171.0,No,30+ km,2,2,0,Active
+EMP-0624,Engineering,Mid,6.0,Band 2,4443.0,No,6-15 km,2,2,0,Active
+EMP-0625,Customer Support,Entry,0.4,Band 1,3843.0,No,0-5 km,2,2,0,Active
+EMP-0626,Operations,Mid,2.8,Band 2,5263.0,Yes,16-30 km,3,4,0,Active
+EMP-0627,Operations,Senior,11.3,Band 3,6948.0,Yes,6-15 km,3,1,0,Active
+EMP-0628,Engineering,Mid,3.6,Band 2,5584.0,Yes,16-30 km,2,1,0,Active
+EMP-0629,Engineering,Senior,8.9,Band 3,7931.0,No,6-15 km,4,1,0,Active
+EMP-0630,Finance,Senior,4.0,Band 3,8926.0,No,30+ km,3,4,1,Left
+EMP-0631,Engineering,Senior,3.8,Band 3,6918.0,No,30+ km,4,3,0,Active
+EMP-0632,Operations,Mid,2.2,Band 2,6117.0,No,0-5 km,4,2,1,Left
+EMP-0633,Operations,Mid,3.9,Band 2,4583.0,No,6-15 km,3,4,0,Active
+EMP-0634,Finance,Entry,0.7,Band 1,3036.0,No,0-5 km,3,3,0,Active
+EMP-0635,Operations,Lead,8.3,Band 4,10162.0,No,0-5 km,3,4,0,Active
+EMP-0636,Engineering,Mid,6.9,Band 2,4759.0,No,6-15 km,3,3,0,Active
+EMP-0637,Customer Support,Senior,5.2,Band 3,8172.0,No,16-30 km,3,3,0,Active
+EMP-0638,Sales,Entry,0.7,Band 1,4125.0,No,6-15 km,2,3,0,Active
+EMP-0639,Human Resources,Senior,3.4,Band 3,8570.0,No,16-30 km,2,2,0,Active
+EMP-0640,Engineering,Senior,6.9,Band 3,8430.0,No,0-5 km,2,4,0,Active
+EMP-0641,Human Resources,Senior,3.5,Band 3,8614.0,No,6-15 km,2,3,0,Active
+EMP-0642,Operations,Lead,14.8,Band 4,10074.0,Yes,0-5 km,3,3,0,Active
+EMP-0643,Engineering,Mid,8.7,Band 2,4732.0,No,16-30 km,2,3,0,Active
+EMP-0644,Human Resources,Mid,4.7,Band 2,5834.0,No,16-30 km,4,3,0,Active
+EMP-0645,Engineering,Entry,2.3,Band 1,3956.0,No,16-30 km,3,3,0,Active
+EMP-0646,Customer Support,Entry,0.2,Band 1,4135.0,No,16-30 km,3,3,1,Left
+EMP-0647,Engineering,Mid,1.0,Band 2,4973.0,No,0-5 km,2,3,0,Active
+EMP-0648,Engineering,Lead,18.6,Band 4,12905.0,Yes,0-5 km,4,3,0,Active
+EMP-0649,Finance,Entry,0.2,Band 1,3389.0,No,6-15 km,1,3,1,Left
+EMP-0650,Customer Support,Entry,0.6,Band 1,4002.0,Yes,6-15 km,4,3,1,Left
+EMP-0651,Operations,Entry,0.8,Band 1,4046.0,Yes,30+ km,4,2,0,Active
+EMP-0652,Operations,Lead,12.2,Band 4,11559.0,No,0-5 km,3,4,0,Active
+EMP-0653,Operations,Senior,4.5,Band 3,7343.0,No,30+ km,1,1,0,Active
+EMP-0654,Sales,Entry,2.3,Band 1,3974.0,No,16-30 km,3,3,0,Active
+EMP-0655,Finance,Senior,11.1,Band 3,6972.0,No,6-15 km,3,3,0,Active
+EMP-0656,Sales,Entry,1.0,Band 1,3331.0,No,6-15 km,2,2,1,Left
+EMP-0657,Finance,Senior,8.5,Band 3,7655.0,No,6-15 km,3,4,0,Active
+EMP-0658,Operations,Entry,0.2,Band 1,3907.0,Yes,6-15 km,1,2,1,Left
+EMP-0659,Human Resources,Entry,2.0,Band 1,2905.0,No,6-15 km,2,2,0,Active
+EMP-0660,Sales,Lead,12.7,Band 4,13594.0,Yes,0-5 km,2,1,0,Active
+EMP-0661,Sales,Senior,15.0,Band 3,8804.0,No,0-5 km,4,3,0,Active
+EMP-0662,Customer Support,Lead,10.4,Band 4,12883.0,No,16-30 km,2,2,0,Active
+EMP-0663,Customer Support,Senior,7.0,Band 3,8838.0,No,16-30 km,2,3,0,Active
+EMP-0664,Engineering,Mid,2.9,Band 2,5935.0,No,30+ km,1,3,0,Active
+EMP-0665,Sales,Mid,4.3,Band 2,5836.0,No,16-30 km,2,4,1,Left
+EMP-0666,Human Resources,Senior,4.3,Band 3,8308.0,No,0-5 km,3,2,0,Active
+EMP-0667,Operations,Entry,1.7,Band 1,4083.0,No,0-5 km,3,4,0,Active
+EMP-0668,Engineering,Senior,4.2,Band 3,8596.0,No,6-15 km,1,3,0,Active
+EMP-0669,Human Resources,Mid,0.6,Band 2,5989.0,No,6-15 km,4,3,1,Left
+EMP-0670,Engineering,Entry,0.6,Band 1,3808.0,No,0-5 km,3,1,1,Left
+EMP-0671,Human Resources,Entry,1.1,Band 1,3414.0,No,0-5 km,1,3,1,Left
+EMP-0672,Engineering,Entry,2.2,Band 1,4063.0,Yes,6-15 km,3,3,0,Active
+EMP-0673,Sales,Mid,2.9,Band 2,5330.0,No,16-30 km,2,4,0,Active
+EMP-0674,Finance,Mid,4.5,Band 2,6279.0,Yes,0-5 km,4,2,0,Active
+EMP-0675,Sales,Mid,8.3,Band 2,4890.0,Yes,16-30 km,2,4,0,Active
+EMP-0676,Engineering,Mid,4.3,Band 2,6346.0,No,16-30 km,3,3,0,Active
+EMP-0677,Operations,Lead,9.6,Band 4,10282.0,No,16-30 km,4,4,0,Active
+EMP-0678,Customer Support,Mid,0.5,Band 2,6320.0,No,16-30 km,3,1,0,Active
+EMP-0679,Operations,Mid,0.8,Band 2,4982.0,Yes,6-15 km,1,2,0,Active
+EMP-0680,Operations,Entry,0.4,Band 1,2990.0,Yes,6-15 km,3,1,0,Active
+EMP-0681,Operations,Entry,0.7,Band 1,3161.0,Yes,0-5 km,1,3,1,Left
+EMP-0682,Customer Support,Senior,4.4,Band 3,8162.0,Yes,16-30 km,3,3,0,Active
+EMP-0683,Operations,Mid,3.4,Band 2,4967.0,No,6-15 km,4,2,0,Active
+EMP-0684,Sales,Mid,2.7,Band 2,5840.0,No,16-30 km,4,3,1,Left
+EMP-0685,Sales,Entry,1.1,Band 1,3658.0,No,0-5 km,3,4,0,Active
+EMP-0686,Sales,Entry,1.9,Band 1,3589.0,No,0-5 km,4,3,0,Active
+EMP-0687,Operations,Entry,0.7,Band 1,2893.0,Yes,30+ km,2,2,0,Active
+EMP-0688,Engineering,Lead,6.9,Band 4,10461.0,Yes,16-30 km,3,4,0,Active
+EMP-0689,Sales,Entry,0.4,Band 1,3554.0,No,0-5 km,3,4,1,Left
+EMP-0690,Customer Support,Senior,5.3,Band 3,6921.0,No,6-15 km,2,4,0,Active
+EMP-0691,Operations,Entry,1.7,Band 1,3910.0,Yes,6-15 km,3,2,0,Active
+EMP-0692,Sales,Senior,4.2,Band 3,9563.0,No,30+ km,4,3,0,Active
+EMP-0693,Operations,Mid,2.4,Band 2,6186.0,No,0-5 km,4,3,0,Active
+EMP-0694,Finance,Senior,9.3,Band 3,9568.0,No,6-15 km,2,4,0,Active
+EMP-0695,Human Resources,Senior,10.2,Band 3,6839.0,Yes,0-5 km,3,3,0,Active
+EMP-0696,Engineering,Mid,0.6,Band 2,6200.0,No,6-15 km,3,2,0,Active
+EMP-0697,Sales,Entry,2.1,Band 1,3776.0,Yes,6-15 km,1,4,0,Active
+EMP-0698,Operations,Entry,3.7,Band 1,2952.0,Yes,6-15 km,4,3,0,Active
+EMP-0699,Sales,Lead,8.0,Band 4,11980.0,No,6-15 km,4,3,0,Active
+EMP-0700,Sales,Mid,0.5,Band 2,4716.0,No,6-15 km,1,2,1,Left
+EMP-0701,Operations,Senior,3.4,Band 3,9113.0,Yes,6-15 km,4,2,1,Left
+EMP-0702,Customer Support,Mid,4.5,Band 2,5365.0,No,0-5 km,3,1,1,Left
+EMP-0703,Operations,Senior,4.5,Band 3,8542.0,No,6-15 km,1,3,0,Active
+EMP-0704,Sales,Mid,7.1,Band 2,4478.0,No,16-30 km,4,2,0,Active
+EMP-0705,Sales,Mid,4.2,Band 2,6115.0,Yes,16-30 km,1,4,1,Left
+EMP-0706,Sales,Senior,8.0,Band 3,8539.0,No,0-5 km,3,1,0,Active
+EMP-0707,Sales,Mid,1.8,Band 2,4656.0,No,16-30 km,3,2,0,Active
+EMP-0708,Engineering,Senior,3.5,Band 3,7761.0,No,16-30 km,3,3,0,Active
+EMP-0709,Customer Support,Mid,8.4,Band 2,5101.0,No,6-15 km,3,2,0,Active
+EMP-0710,Human Resources,Entry,2.0,Band 1,3802.0,No,0-5 km,4,3,0,Active
+EMP-0711,Engineering,Mid,7.6,Band 2,5051.0,No,30+ km,3,1,0,Active
+EMP-0712,Customer Support,Mid,3.2,Band 2,6497.0,No,0-5 km,3,4,1,Left
+EMP-0713,Engineering,Senior,6.2,Band 3,9421.0,No,6-15 km,4,4,0,Active
+EMP-0714,Customer Support,Senior,7.3,Band 3,8497.0,No,30+ km,3,3,0,Active
+EMP-0715,Operations,Mid,1.8,Band 2,5728.0,Yes,16-30 km,3,2,1,Left
+EMP-0716,Customer Support,Mid,2.9,Band 2,4516.0,No,0-5 km,3,4,1,Left
+EMP-0717,Operations,Mid,1.9,Band 2,5529.0,Yes,16-30 km,2,3,1,Left
+EMP-0718,Engineering,Lead,12.1,Band 4,10392.0,Yes,16-30 km,2,3,1,Left
+EMP-0719,Customer Support,Lead,11.8,Band 4,13525.0,Yes,6-15 km,2,4,1,Left
+EMP-0720,Customer Support,Senior,10.7,Band 3,9370.0,No,0-5 km,2,3,0,Active
+EMP-0721,Sales,Mid,2.5,Band 2,6126.0,Yes,6-15 km,4,4,0,Active
+EMP-0722,Operations,Senior,7.4,Band 3,6809.0,No,6-15 km,2,1,0,Active
+EMP-0723,Engineering,Mid,9.0,Band 2,5737.0,No,0-5 km,2,1,0,Active
+EMP-0724,Customer Support,Lead,4.2,Band 4,12560.0,No,16-30 km,2,3,0,Active
+EMP-0725,Customer Support,Entry,1.0,Band 1,3787.0,No,0-5 km,3,3,0,Active
+EMP-0726,Sales,Mid,10.0,Band 2,5861.0,Yes,16-30 km,3,4,0,Active
+EMP-0727,Customer Support,Entry,0.5,Band 1,3549.0,No,6-15 km,3,3,0,Active
+EMP-0728,Sales,Mid,3.0,Band 2,4585.0,No,0-5 km,2,3,0,Active
+EMP-0729,Customer Support,Entry,0.2,Band 1,3878.0,No,6-15 km,2,4,0,Active
+EMP-0730,Operations,Lead,5.8,Band 4,10778.0,No,0-5 km,4,4,0,Active
+EMP-0731,Customer Support,Lead,4.1,Band 4,11828.0,Yes,16-30 km,3,3,0,Active
+EMP-0732,Engineering,Lead,6.5,Band 4,10072.0,No,16-30 km,1,3,0,Active
+EMP-0733,Sales,Mid,4.5,Band 2,5439.0,Yes,16-30 km,2,4,0,Active
+EMP-0734,Sales,Lead,12.0,Band 4,10327.0,Yes,6-15 km,4,2,1,Left
+EMP-0735,Customer Support,Mid,1.6,Band 2,6297.0,No,0-5 km,1,2,0,Active
+EMP-0736,Finance,Senior,8.6,Band 3,6959.0,No,6-15 km,2,2,0,Active
+EMP-0737,Customer Support,Entry,0.7,Band 1,2811.0,No,6-15 km,3,4,0,Active
+EMP-0738,Human Resources,Senior,2.8,Band 3,8586.0,No,16-30 km,3,3,0,Active
+EMP-0739,Finance,Senior,6.7,Band 3,8235.0,No,6-15 km,3,3,0,Active
+EMP-0740,Engineering,Mid,0.5,Band 2,6182.0,No,16-30 km,1,2,0,Active
+EMP-0741,Operations,Mid,1.8,Band 2,4924.0,No,6-15 km,4,4,0,Active
+EMP-0742,Sales,Mid,4.6,Band 2,6252.0,No,6-15 km,3,3,0,Active
+EMP-0743,Operations,Mid,3.4,Band 2,6019.0,Yes,0-5 km,4,3,0,Active
+EMP-0744,Engineering,Mid,4.0,Band 2,5421.0,No,16-30 km,1,1,1,Left
+EMP-0745,Human Resources,Mid,2.8,Band 2,6393.0,No,6-15 km,1,1,0,Active
+EMP-0746,Operations,Mid,0.5,Band 2,4499.0,Yes,0-5 km,4,3,1,Left
+EMP-0747,Human Resources,Senior,6.6,Band 3,9432.0,No,0-5 km,2,3,0,Active
+EMP-0748,Human Resources,Entry,0.2,Band 1,3006.0,No,0-5 km,3,3,0,Active
+EMP-0749,Customer Support,Senior,4.0,Band 3,8001.0,No,16-30 km,2,2,0,Active
+EMP-0750,Sales,Entry,0.7,Band 1,3253.0,No,16-30 km,3,2,0,Active
+EMP-0751,Sales,Entry,1.0,Band 1,3531.0,No,6-15 km,3,3,0,Active
+EMP-0752,Finance,Mid,4.4,Band 2,5045.0,No,6-15 km,3,1,0,Active
+EMP-0753,Operations,Senior,11.6,Band 3,8418.0,Yes,16-30 km,3,3,1,Left
+EMP-0754,Sales,Mid,4.0,Band 2,5214.0,No,0-5 km,4,2,0,Active
+EMP-0755,Engineering,Entry,1.4,Band 1,3809.0,No,6-15 km,3,3,1,Left
+EMP-0756,Customer Support,Entry,0.5,Band 1,4141.0,No,6-15 km,4,4,0,Active
+EMP-0757,Customer Support,Entry,0.8,Band 1,2852.0,Yes,6-15 km,2,1,1,Left
+EMP-0758,Operations,Mid,1.4,Band 2,5831.0,Yes,6-15 km,4,3,0,Active
+EMP-0759,Operations,Senior,7.3,Band 3,7609.0,No,6-15 km,3,3,0,Active
+EMP-0760,Customer Support,Mid,4.5,Band 2,5901.0,No,0-5 km,3,3,0,Active
+EMP-0761,Customer Support,Entry,0.7,Band 1,4041.0,No,0-5 km,4,4,0,Active
+EMP-0762,Operations,Senior,7.3,Band 3,7000.0,Yes,0-5 km,3,4,0,Active
+EMP-0763,Finance,Entry,0.3,Band 1,3869.0,Yes,16-30 km,3,3,0,Active
+EMP-0764,Engineering,Entry,3.4,Band 1,3589.0,No,0-5 km,4,3,0,Active
+EMP-0765,Engineering,Senior,2.2,Band 3,9528.0,Yes,16-30 km,1,3,0,Active
+EMP-0766,Operations,Senior,2.6,Band 3,9257.0,No,6-15 km,1,3,0,Active
+EMP-0767,Finance,Entry,1.5,Band 1,3524.0,Yes,16-30 km,4,3,0,Active
+EMP-0768,Customer Support,Senior,4.6,Band 3,9582.0,Yes,16-30 km,3,4,1,Left
+EMP-0769,Engineering,Mid,9.2,Band 2,6398.0,Yes,16-30 km,3,4,0,Active
+EMP-0770,Engineering,Mid,1.7,Band 2,6376.0,Yes,30+ km,3,4,1,Left
+EMP-0771,Engineering,Senior,9.9,Band 3,8071.0,No,0-5 km,3,2,0,Active
+EMP-0772,Operations,Entry,0.4,Band 1,3866.0,No,6-15 km,3,4,0,Active
+EMP-0773,Operations,Mid,3.0,Band 2,5102.0,No,6-15 km,3,2,0,Active
+EMP-0774,Sales,Mid,4.2,Band 2,4383.0,No,0-5 km,2,1,1,Left
+EMP-0775,Operations,Mid,1.0,Band 2,5462.0,No,0-5 km,2,3,0,Active
+EMP-0776,Sales,Entry,1.9,Band 1,3296.0,No,6-15 km,2,4,0,Active
+EMP-0777,Operations,Entry,0.7,Band 1,3974.0,No,0-5 km,3,2,0,Active
+EMP-0778,Sales,Mid,3.3,Band 2,4480.0,No,0-5 km,2,3,0,Active
+EMP-0779,Sales,Senior,6.2,Band 3,9461.0,Yes,6-15 km,1,3,0,Active
+EMP-0780,Customer Support,Mid,1.4,Band 2,4387.0,Yes,0-5 km,4,3,1,Left
+EMP-0781,Engineering,Mid,1.9,Band 2,4660.0,No,0-5 km,1,3,0,Active
+EMP-0782,Sales,Lead,4.7,Band 4,13538.0,No,0-5 km,4,3,0,Active
+EMP-0783,Sales,Senior,3.5,Band 3,8596.0,Yes,16-30 km,3,3,0,Active
+EMP-0784,Operations,Mid,3.1,Band 2,5754.0,No,6-15 km,2,3,0,Active
+EMP-0785,Human Resources,Entry,0.5,Band 1,3221.0,No,16-30 km,3,2,1,Left
+EMP-0786,Operations,Entry,0.6,Band 1,3101.0,No,0-5 km,4,3,0,Active
+EMP-0787,Finance,Senior,12.1,Band 3,9487.0,Yes,30+ km,2,3,0,Active
+EMP-0788,Finance,Senior,7.3,Band 3,9063.0,No,0-5 km,3,2,0,Active
+EMP-0789,Operations,Mid,1.0,Band 2,5530.0,No,6-15 km,4,4,0,Active
+EMP-0790,Sales,Senior,6.4,Band 3,7958.0,No,0-5 km,3,2,0,Active
+EMP-0791,Sales,Senior,2.5,Band 3,9374.0,Yes,0-5 km,1,2,0,Active
+EMP-0792,Engineering,Entry,0.5,Band 1,4189.0,No,0-5 km,4,4,0,Active
+EMP-0793,Sales,Senior,9.2,Band 3,7350.0,Yes,0-5 km,2,3,0,Active
+EMP-0794,Customer Support,Entry,1.0,Band 1,3264.0,No,6-15 km,2,2,0,Active
+EMP-0795,Customer Support,Entry,4.3,Band 1,3630.0,Yes,0-5 km,4,3,1,Left
+EMP-0796,Customer Support,Mid,6.8,Band 2,4960.0,No,0-5 km,2,2,0,Active
+EMP-0797,Operations,Entry,0.9,Band 1,2818.0,No,6-15 km,2,2,0,Active
+EMP-0798,Operations,Senior,6.0,Band 3,8032.0,Yes,6-15 km,3,4,0,Active
+EMP-0799,Customer Support,Senior,5.1,Band 3,7233.0,No,30+ km,3,2,1,Left
+EMP-0800,Engineering,Senior,13.6,Band 3,8186.0,No,6-15 km,1,3,0,Active
+EMP-0801,Finance,Entry,0.9,Band 1,2886.0,No,0-5 km,1,1,1,Left
+EMP-0802,Customer Support,Mid,3.3,Band 2,6165.0,No,6-15 km,4,2,0,Active
+EMP-0803,Sales,Mid,5.0,Band 2,4845.0,Yes,16-30 km,3,4,1,Left
+EMP-0804,Sales,Senior,6.4,Band 3,8262.0,Yes,30+ km,2,3,0,Active
+EMP-0805,Human Resources,Senior,7.3,Band 3,9274.0,Yes,16-30 km,4,4,0,Active
+EMP-0806,Finance,Entry,1.2,Band 1,3409.0,No,0-5 km,3,3,0,Active
+EMP-0807,Operations,Senior,9.3,Band 3,9154.0,Yes,30+ km,3,3,0,Active
+EMP-0808,Engineering,Mid,8.6,Band 2,5077.0,Yes,16-30 km,4,2,0,Active
+EMP-0809,Human Resources,Mid,3.8,Band 2,4962.0,No,16-30 km,3,3,0,Active
+EMP-0810,Sales,Mid,4.2,Band 2,5473.0,No,16-30 km,2,2,1,Left
+EMP-0811,Human Resources,Entry,0.5,Band 1,3026.0,No,0-5 km,3,4,0,Active
+EMP-0812,Sales,Mid,7.5,Band 2,5691.0,No,30+ km,3,3,0,Active
+EMP-0813,Human Resources,Lead,5.6,Band 4,10071.0,No,6-15 km,2,3,0,Active
+EMP-0814,Sales,Entry,4.5,Band 1,3704.0,No,16-30 km,4,3,0,Active
+EMP-0815,Finance,Mid,3.4,Band 2,6171.0,No,6-15 km,3,1,0,Active
+EMP-0816,Customer Support,Senior,10.6,Band 3,8364.0,No,30+ km,1,1,0,Active
+EMP-0817,Customer Support,Mid,5.3,Band 2,5314.0,No,0-5 km,3,3,0,Active
+EMP-0818,Finance,Entry,1.2,Band 1,3339.0,No,6-15 km,2,1,1,Left
+EMP-0819,Operations,Senior,6.3,Band 3,7457.0,No,0-5 km,2,1,0,Active
+EMP-0820,Engineering,Entry,1.5,Band 1,4176.0,Yes,30+ km,2,4,1,Left
+EMP-0821,Engineering,Entry,5.0,Band 1,4197.0,No,30+ km,3,4,0,Active
+EMP-0822,Engineering,Entry,1.0,Band 1,4095.0,Yes,16-30 km,4,3,0,Active
+EMP-0823,Human Resources,Mid,8.4,Band 2,6213.0,Yes,30+ km,4,2,0,Active
+EMP-0824,Engineering,Entry,0.4,Band 1,3586.0,No,0-5 km,3,1,0,Active
+EMP-0825,Sales,Senior,9.4,Band 3,8862.0,Yes,0-5 km,3,2,0,Active
+EMP-0826,Operations,Entry,0.3,Band 1,2809.0,No,6-15 km,3,4,1,Left
+EMP-0827,Sales,Senior,1.6,Band 3,7088.0,No,6-15 km,2,2,0,Active
+EMP-0828,Finance,Mid,0.8,Band 2,6361.0,No,16-30 km,3,3,0,Active
+EMP-0829,Sales,Entry,0.4,Band 1,3613.0,Yes,6-15 km,2,4,1,Left
+EMP-0830,Operations,Senior,12.9,Band 3,7902.0,Yes,6-15 km,2,1,0,Active
+EMP-0831,Sales,Senior,3.6,Band 3,8896.0,No,30+ km,2,3,0,Active
+EMP-0832,Sales,Mid,1.1,Band 2,6108.0,No,0-5 km,3,4,0,Active
+EMP-0833,Customer Support,Senior,5.3,Band 3,8396.0,No,6-15 km,3,3,0,Active
+EMP-0834,Sales,Mid,4.1,Band 2,4443.0,Yes,0-5 km,3,4,0,Active
+EMP-0835,Sales,Mid,3.1,Band 2,5909.0,Yes,30+ km,2,3,1,Left
+EMP-0836,Sales,Mid,4.1,Band 2,4435.0,No,0-5 km,3,3,0,Active
+EMP-0837,Customer Support,Mid,4.1,Band 2,6208.0,No,6-15 km,3,4,0,Active
+EMP-0838,Customer Support,Mid,6.6,Band 2,6243.0,No,0-5 km,3,3,0,Active
+EMP-0839,Customer Support,Mid,6.4,Band 2,5074.0,No,6-15 km,4,4,0,Active
+EMP-0840,Finance,Mid,3.8,Band 2,5520.0,No,6-15 km,3,1,0,Active
+EMP-0841,Finance,Mid,4.4,Band 2,5250.0,Yes,30+ km,4,3,0,Active
+EMP-0842,Sales,Senior,16.0,Band 3,9588.0,Yes,30+ km,2,1,1,Left
+EMP-0843,Finance,Entry,4.3,Band 1,2991.0,No,30+ km,4,2,1,Left
+EMP-0844,Operations,Entry,0.3,Band 1,4071.0,Yes,6-15 km,4,3,1,Left
+EMP-0845,Engineering,Mid,5.5,Band 2,5282.0,No,16-30 km,3,2,0,Active
+EMP-0846,Customer Support,Senior,5.5,Band 3,9117.0,Yes,0-5 km,3,4,0,Active
+EMP-0847,Customer Support,Mid,5.5,Band 2,4850.0,No,6-15 km,3,3,0,Active
+EMP-0848,Human Resources,Mid,2.5,Band 2,5421.0,No,30+ km,3,2,1,Left
+EMP-0849,Sales,Entry,3.3,Band 1,3190.0,No,6-15 km,2,3,1,Left
+EMP-0850,Engineering,Senior,5.6,Band 3,9425.0,No,16-30 km,1,2,1,Left
+EMP-0851,Sales,Senior,10.9,Band 3,9142.0,No,0-5 km,1,3,0,Active
+EMP-0852,Sales,Entry,1.8,Band 1,4169.0,No,6-15 km,4,4,0,Active
+EMP-0853,Operations,Entry,1.8,Band 1,4052.0,No,0-5 km,2,4,0,Active
+EMP-0854,Customer Support,Entry,4.2,Band 1,4133.0,No,6-15 km,3,2,0,Active
+EMP-0855,Operations,Senior,8.2,Band 3,7510.0,No,6-15 km,4,3,0,Active
+EMP-0856,Finance,Mid,3.1,Band 2,5269.0,No,0-5 km,3,4,1,Left
+EMP-0857,Engineering,Mid,6.6,Band 2,5177.0,No,16-30 km,3,3,0,Active
+EMP-0858,Human Resources,Entry,1.9,Band 1,3891.0,No,16-30 km,1,2,0,Active
+EMP-0859,Customer Support,Senior,6.6,Band 3,7213.0,Yes,0-5 km,3,2,1,Left
+EMP-0860,Operations,Entry,1.0,Band 1,3431.0,No,30+ km,3,2,1,Left
+EMP-0861,Finance,Entry,1.6,Band 1,3013.0,No,16-30 km,4,1,0,Active
+EMP-0862,Finance,Mid,0.9,Band 2,5465.0,No,0-5 km,3,3,0,Active
+EMP-0863,Customer Support,Mid,3.8,Band 2,4826.0,Yes,6-15 km,3,4,0,Active
+EMP-0864,Finance,Senior,8.2,Band 3,9451.0,No,16-30 km,2,4,0,Active
+EMP-0865,Operations,Mid,2.9,Band 2,4919.0,No,16-30 km,1,4,1,Left
+EMP-0866,Sales,Lead,17.2,Band 4,13201.0,No,6-15 km,3,3,0,Active
+EMP-0867,Engineering,Mid,0.5,Band 2,6164.0,Yes,0-5 km,1,3,1,Left
+EMP-0868,Human Resources,Senior,6.4,Band 3,9110.0,No,6-15 km,3,4,0,Active
+EMP-0869,Operations,Senior,10.8,Band 3,6912.0,No,0-5 km,4,1,0,Active
+EMP-0870,Engineering,Lead,9.3,Band 4,13128.0,No,6-15 km,2,2,0,Active
+EMP-0871,Sales,Mid,3.2,Band 2,6282.0,No,16-30 km,1,2,0,Active
+EMP-0872,Sales,Mid,10.0,Band 2,5131.0,No,16-30 km,2,3,0,Active
+EMP-0873,Engineering,Senior,5.2,Band 3,8145.0,No,6-15 km,4,4,0,Active
+EMP-0874,Finance,Entry,0.4,Band 1,3073.0,Yes,6-15 km,4,2,0,Active
+EMP-0875,Engineering,Senior,6.9,Band 3,8009.0,No,6-15 km,3,4,0,Active
+EMP-0876,Human Resources,Mid,2.1,Band 2,5227.0,No,16-30 km,3,3,0,Active
+EMP-0877,Customer Support,Entry,0.9,Band 1,3242.0,No,0-5 km,3,4,0,Active
+EMP-0878,Customer Support,Entry,2.8,Band 1,3116.0,No,16-30 km,1,2,0,Active
+EMP-0879,Engineering,Senior,4.6,Band 3,7715.0,No,6-15 km,3,4,0,Active
+EMP-0880,Operations,Mid,2.3,Band 2,6422.0,No,0-5 km,2,2,0,Active
+EMP-0881,Customer Support,Senior,5.9,Band 3,8218.0,No,6-15 km,1,2,0,Active
+EMP-0882,Customer Support,Entry,1.6,Band 1,3121.0,No,0-5 km,2,3,0,Active
+EMP-0883,Human Resources,Entry,1.0,Band 1,3136.0,Yes,0-5 km,1,1,0,Active
+EMP-0884,Human Resources,Mid,3.5,Band 2,4507.0,No,16-30 km,3,2,0,Active
+EMP-0885,Finance,Senior,7.4,Band 3,7099.0,Yes,0-5 km,3,3,0,Active
+EMP-0886,Engineering,Entry,0.6,Band 1,4034.0,No,30+ km,2,3,0,Active
+EMP-0887,Sales,Mid,2.0,Band 2,4447.0,Yes,0-5 km,3,4,0,Active
+EMP-0888,Operations,Senior,6.1,Band 3,8494.0,No,0-5 km,4,3,0,Active
+EMP-0889,Customer Support,Mid,1.8,Band 2,5269.0,No,30+ km,2,4,1,Left
+EMP-0890,Engineering,Lead,10.0,Band 4,12573.0,No,6-15 km,1,1,0,Active
+EMP-0891,Customer Support,Mid,1.9,Band 2,6195.0,Yes,0-5 km,3,3,0,Active
+EMP-0892,Sales,Mid,1.9,Band 2,6160.0,Yes,6-15 km,2,2,1,Left
+EMP-0893,Engineering,Senior,16.0,Band 3,7756.0,Yes,16-30 km,2,2,0,Active
+EMP-0894,Human Resources,Lead,5.3,Band 4,11659.0,No,0-5 km,3,2,0,Active
+EMP-0895,Engineering,Mid,4.3,Band 2,6175.0,No,30+ km,4,3,0,Active
+EMP-0896,Customer Support,Mid,6.3,Band 2,5370.0,No,6-15 km,4,3,0,Active
+EMP-0897,Engineering,Mid,2.1,Band 2,4367.0,No,6-15 km,3,3,0,Active
+EMP-0898,Customer Support,Entry,1.3,Band 1,3051.0,No,0-5 km,4,2,1,Left
+EMP-0899,Engineering,Senior,1.5,Band 3,9418.0,No,6-15 km,4,2,1,Left
+EMP-0900,Engineering,Entry,3.2,Band 1,3859.0,No,16-30 km,3,2,0,Active
+EMP-0901,Finance,Senior,13.6,Band 3,9508.0,No,0-5 km,1,2,0,Active
+EMP-0902,Engineering,Entry,1.7,Band 1,2916.0,No,30+ km,2,2,0,Active
+EMP-0903,Engineering,Entry,1.2,Band 1,3161.0,No,0-5 km,3,4,0,Active
+EMP-0904,Engineering,Entry,1.0,Band 1,3640.0,No,30+ km,4,3,0,Active
+EMP-0905,Engineering,Senior,9.9,Band 3,9515.0,No,6-15 km,3,4,0,Active
+EMP-0906,Sales,Entry,1.2,Band 1,3819.0,No,6-15 km,1,4,0,Active
+EMP-0907,Operations,Entry,1.0,Band 1,4190.0,Yes,6-15 km,1,1,1,Left
+EMP-0908,Customer Support,Mid,1.7,Band 2,5590.0,Yes,16-30 km,1,2,1,Left
+EMP-0909,Sales,Mid,1.9,Band 2,4561.0,Yes,0-5 km,3,3,0,Active
+EMP-0910,Sales,Lead,3.6,Band 4,12599.0,Yes,6-15 km,2,3,0,Active
+EMP-0911,Finance,Mid,2.5,Band 2,5728.0,No,0-5 km,4,3,0,Active
+EMP-0912,Sales,Mid,0.9,Band 2,5681.0,Yes,30+ km,2,2,1,Left
+EMP-0913,Engineering,Mid,5.3,Band 2,5744.0,No,30+ km,3,3,0,Active
+EMP-0914,Sales,Mid,3.4,Band 2,5454.0,No,0-5 km,3,3,0,Active
+EMP-0915,Operations,Mid,0.9,Band 2,6447.0,No,16-30 km,2,4,0,Active
+EMP-0916,Finance,Senior,12.7,Band 3,8759.0,Yes,6-15 km,3,2,0,Active
+EMP-0917,Engineering,Senior,14.5,Band 3,6808.0,No,0-5 km,4,3,0,Active
+EMP-0918,Finance,Mid,0.5,Band 2,4920.0,No,30+ km,1,3,0,Active
+EMP-0919,Sales,Entry,2.0,Band 1,3777.0,No,30+ km,2,4,1,Left
+EMP-0920,Human Resources,Entry,1.2,Band 1,4115.0,Yes,30+ km,2,1,1,Left
+EMP-0921,Engineering,Mid,3.4,Band 2,4493.0,No,16-30 km,3,3,0,Active
+EMP-0922,Customer Support,Senior,7.6,Band 3,7953.0,No,0-5 km,3,4,0,Active
+EMP-0923,Sales,Mid,2.5,Band 2,6418.0,Yes,0-5 km,3,4,1,Left
+EMP-0924,Customer Support,Senior,2.9,Band 3,9253.0,No,6-15 km,3,1,0,Active
+EMP-0925,Operations,Senior,8.1,Band 3,8366.0,Yes,30+ km,3,1,0,Active
+EMP-0926,Engineering,Entry,2.6,Band 1,3493.0,No,6-15 km,1,1,1,Left
+EMP-0927,Human Resources,Entry,0.9,Band 1,2935.0,No,30+ km,3,1,0,Active
+EMP-0928,Engineering,Mid,5.4,Band 2,5756.0,No,16-30 km,3,3,0,Active
+EMP-0929,Sales,Mid,5.2,Band 2,4851.0,No,0-5 km,3,1,0,Active
+EMP-0930,Customer Support,Entry,0.2,Band 1,3404.0,Yes,16-30 km,3,3,0,Active
+EMP-0931,Sales,Mid,0.6,Band 2,4445.0,No,30+ km,3,4,0,Active
+EMP-0932,Finance,Mid,1.9,Band 2,5333.0,No,0-5 km,3,2,0,Active
+EMP-0933,Operations,Mid,8.4,Band 2,6115.0,No,6-15 km,2,3,1,Left
+EMP-0934,Sales,Entry,0.9,Band 1,3067.0,No,0-5 km,3,3,0,Active
+EMP-0935,Engineering,Entry,1.2,Band 1,3382.0,No,30+ km,3,3,0,Active
+EMP-0936,Customer Support,Senior,7.9,Band 3,9575.0,Yes,16-30 km,2,3,1,Left
+EMP-0937,Engineering,Mid,2.4,Band 2,4900.0,No,6-15 km,4,3,0,Active
+EMP-0938,Customer Support,Entry,1.8,Band 1,4090.0,No,16-30 km,3,4,0,Active
+EMP-0939,Operations,Senior,8.7,Band 3,7791.0,No,16-30 km,2,3,0,Active
+EMP-0940,Sales,Senior,5.2,Band 3,9517.0,Yes,6-15 km,4,3,0,Active
+EMP-0941,Sales,Mid,5.7,Band 2,6446.0,No,0-5 km,4,1,0,Active
+EMP-0942,Customer Support,Entry,0.6,Band 1,3853.0,No,0-5 km,2,3,0,Active
+EMP-0943,Customer Support,Mid,8.9,Band 2,5975.0,No,16-30 km,3,2,0,Active
+EMP-0944,Human Resources,Mid,3.4,Band 2,6245.0,No,6-15 km,4,2,0,Active
+EMP-0945,Engineering,Entry,1.1,Band 1,3757.0,No,6-15 km,3,4,0,Active
+EMP-0946,Customer Support,Mid,9.6,Band 2,5819.0,Yes,0-5 km,3,2,0,Active
+EMP-0947,Customer Support,Lead,14.5,Band 4,12681.0,No,6-15 km,4,4,0,Active
+EMP-0948,Operations,Mid,2.4,Band 2,5050.0,No,6-15 km,3,3,0,Active
+EMP-0949,Customer Support,Senior,4.4,Band 3,8283.0,No,0-5 km,3,2,0,Active
+EMP-0950,Operations,Senior,2.8,Band 3,8397.0,No,0-5 km,4,4,0,Active
+EMP-0951,Operations,Entry,3.4,Band 1,3658.0,No,0-5 km,2,4,0,Active
+EMP-0952,Customer Support,Senior,3.4,Band 3,8214.0,No,6-15 km,3,3,0,Active
+EMP-0953,Engineering,Entry,1.1,Band 1,3280.0,No,0-5 km,1,3,1,Left
+EMP-0954,Finance,Mid,3.6,Band 2,4352.0,No,6-15 km,3,3,0,Active
+EMP-0955,Engineering,Entry,0.7,Band 1,4005.0,No,0-5 km,4,3,0,Active
+EMP-0956,Engineering,Lead,9.2,Band 4,11879.0,Yes,0-5 km,2,4,0,Active
+EMP-0957,Sales,Mid,1.7,Band 2,4631.0,No,0-5 km,1,3,0,Active
+EMP-0958,Sales,Mid,0.9,Band 2,4709.0,No,6-15 km,3,4,0,Active
+EMP-0959,Operations,Entry,0.3,Band 1,2929.0,No,0-5 km,2,3,0,Active
+EMP-0960,Customer Support,Mid,4.9,Band 2,5783.0,No,30+ km,3,1,0,Active
+EMP-0961,Sales,Entry,1.6,Band 1,2890.0,Yes,30+ km,4,3,1,Left
+EMP-0962,Finance,Mid,1.3,Band 2,4831.0,No,30+ km,2,3,0,Active
+EMP-0963,Finance,Mid,3.9,Band 2,5544.0,No,0-5 km,1,4,0,Active
+EMP-0964,Finance,Mid,3.1,Band 2,4426.0,No,6-15 km,3,2,0,Active
+EMP-0965,Engineering,Entry,1.1,Band 1,3530.0,Yes,16-30 km,3,3,0,Active
+EMP-0966,Human Resources,Senior,10.5,Band 3,8357.0,No,0-5 km,4,2,0,Active
+EMP-0967,Operations,Mid,2.5,Band 2,5192.0,No,16-30 km,1,2,0,Active
+EMP-0968,Operations,Entry,1.7,Band 1,2893.0,Yes,16-30 km,3,3,0,Active
+EMP-0969,Finance,Entry,3.1,Band 1,3350.0,No,16-30 km,4,4,0,Active
+EMP-0970,Sales,Senior,15.6,Band 3,7285.0,No,0-5 km,1,1,0,Active
+EMP-0971,Engineering,Mid,7.2,Band 2,5886.0,Yes,16-30 km,1,4,0,Active
+EMP-0972,Customer Support,Mid,2.4,Band 2,5171.0,No,16-30 km,4,2,0,Active
+EMP-0973,Engineering,Lead,6.0,Band 4,11756.0,No,30+ km,3,3,0,Active
+EMP-0974,Operations,Mid,0.9,Band 2,4412.0,No,6-15 km,3,2,0,Active
+EMP-0975,Sales,Entry,5.0,Band 1,3496.0,Yes,0-5 km,4,2,1,Left
+EMP-0976,Operations,Senior,2.3,Band 3,9556.0,Yes,6-15 km,1,3,0,Active
+EMP-0977,Sales,Mid,2.8,Band 2,5035.0,No,0-5 km,3,4,0,Active
+EMP-0978,Customer Support,Lead,8.1,Band 4,11649.0,No,30+ km,2,3,1,Left
+EMP-0979,Engineering,Mid,3.2,Band 2,5440.0,Yes,16-30 km,4,2,0,Active
+EMP-0980,Operations,Lead,6.6,Band 4,12956.0,Yes,6-15 km,2,4,0,Active
+EMP-0981,Operations,Mid,1.5,Band 2,4869.0,No,0-5 km,3,4,0,Active
+EMP-0982,Customer Support,Entry,0.4,Band 1,3213.0,No,0-5 km,4,3,0,Active
+EMP-0983,Engineering,Entry,4.1,Band 1,3110.0,No,0-5 km,2,4,0,Active
+EMP-0984,Sales,Entry,1.2,Band 1,2871.0,No,16-30 km,2,4,1,Left
+EMP-0985,Human Resources,Entry,3.7,Band 1,3593.0,Yes,30+ km,4,1,1,Left
+EMP-0986,Sales,Entry,1.3,Band 1,3650.0,No,16-30 km,3,1,0,Active
+EMP-0987,Engineering,Lead,6.3,Band 4,11617.0,No,30+ km,2,3,0,Active
+EMP-0988,Customer Support,Entry,5.0,Band 1,2824.0,No,6-15 km,4,3,1,Left
+EMP-0989,Sales,Senior,8.6,Band 3,7310.0,Yes,16-30 km,3,2,0,Active
+EMP-0990,Human Resources,Mid,4.1,Band 2,4828.0,Yes,6-15 km,3,4,1,Left
+EMP-0991,Customer Support,Senior,6.6,Band 3,8831.0,No,0-5 km,3,3,0,Active
+EMP-0992,Operations,Entry,2.2,Band 1,3691.0,No,30+ km,2,2,1,Left
+EMP-0993,Finance,Mid,2.8,Band 2,6389.0,No,16-30 km,3,3,0,Active
+EMP-0994,Sales,Mid,0.5,Band 2,6156.0,No,0-5 km,2,3,0,Active
+EMP-0995,Sales,Mid,6.7,Band 2,5409.0,Yes,16-30 km,1,4,0,Active
+EMP-0996,Engineering,Mid,3.7,Band 2,4713.0,No,6-15 km,2,4,0,Active
+EMP-0997,Operations,Entry,2.1,Band 1,2892.0,No,6-15 km,3,3,0,Active
+EMP-0998,Finance,Entry,0.7,Band 1,3869.0,Yes,6-15 km,2,3,0,Active
+EMP-0999,Engineering,Lead,6.3,Band 4,12024.0,No,6-15 km,3,4,0,Active
+EMP-1000,Customer Support,Senior,3.0,Band 3,7212.0,No,16-30 km,2,4,0,Active
+EMP-1001,Customer Support,Entry,1.3,Band 1,3267.0,Yes,6-15 km,3,3,1,Left
+EMP-1002,Customer Support,Mid,0.6,Band 2,5004.0,No,6-15 km,3,1,0,Active
+EMP-1003,Customer Support,Mid,3.2,Band 2,6292.0,No,30+ km,3,3,0,Active
+EMP-1004,Sales,Lead,12.5,Band 4,10266.0,Yes,6-15 km,3,4,0,Active
+EMP-1005,Sales,Senior,4.3,Band 3,9244.0,No,30+ km,3,2,0,Active
+EMP-1006,Engineering,Entry,5.0,Band 1,3319.0,Yes,6-15 km,1,3,1,Left
+EMP-1007,Engineering,Mid,5.5,Band 2,4571.0,No,6-15 km,4,4,0,Active
+EMP-1008,Sales,Lead,9.5,Band 4,11406.0,No,0-5 km,2,4,0,Active
+EMP-1009,Operations,Mid,7.6,Band 2,5358.0,Yes,6-15 km,3,4,0,Active
+EMP-1010,Operations,Entry,0.6,Band 1,3657.0,No,6-15 km,3,2,0,Active
+EMP-1011,Finance,Senior,1.5,Band 3,8814.0,Yes,6-15 km,3,2,0,Active
+EMP-1012,Operations,Entry,1.3,Band 1,4190.0,No,0-5 km,3,4,0,Active
+EMP-1013,Sales,Mid,3.8,Band 2,6221.0,Yes,16-30 km,3,3,0,Active
+EMP-1014,Finance,Entry,0.2,Band 1,4055.0,No,6-15 km,3,4,0,Active
+EMP-1015,Sales,Mid,2.5,Band 2,4400.0,Yes,0-5 km,3,4,0,Active
+EMP-1016,Customer Support,Senior,7.9,Band 3,9489.0,Yes,16-30 km,2,2,0,Active
+EMP-1017,Engineering,Mid,2.4,Band 2,6462.0,No,30+ km,3,4,0,Active
+EMP-1018,Engineering,Senior,6.7,Band 3,7734.0,Yes,16-30 km,3,2,0,Active
+EMP-1019,Engineering,Entry,0.6,Band 1,3026.0,Yes,6-15 km,4,3,1,Left
+EMP-1020,Engineering,Mid,9.1,Band 2,5307.0,No,0-5 km,3,4,0,Active
+EMP-1021,Engineering,Senior,6.9,Band 3,9454.0,No,16-30 km,2,3,0,Active
+EMP-1022,Sales,Senior,6.7,Band 3,6820.0,No,6-15 km,3,3,0,Active
+EMP-1023,Engineering,Mid,4.1,Band 2,6193.0,No,0-5 km,3,4,0,Active
+EMP-1024,Sales,Entry,2.6,Band 1,3328.0,No,6-15 km,1,2,0,Active
+EMP-1025,Sales,Mid,0.8,Band 2,5290.0,No,30+ km,3,4,0,Active
+EMP-1026,Engineering,Entry,1.4,Band 1,3832.0,No,0-5 km,2,2,0,Active
+EMP-1027,Sales,Mid,1.3,Band 2,5423.0,No,0-5 km,3,2,0,Active
+EMP-1028,Operations,Mid,3.4,Band 2,6400.0,Yes,0-5 km,3,1,1,Left
+EMP-1029,Customer Support,Senior,2.3,Band 3,8313.0,No,0-5 km,2,4,0,Active
+EMP-1030,Human Resources,Senior,13.1,Band 3,9068.0,No,0-5 km,4,3,0,Active
+EMP-1031,Engineering,Mid,2.4,Band 2,4909.0,Yes,6-15 km,3,1,0,Active
+EMP-1032,Sales,Senior,2.6,Band 3,7270.0,Yes,30+ km,4,2,1,Left
+EMP-1033,Engineering,Entry,1.6,Band 1,2887.0,No,0-5 km,3,3,0,Active
+EMP-1034,Finance,Mid,4.8,Band 2,5136.0,No,0-5 km,1,3,0,Active
+EMP-1035,Finance,Mid,0.7,Band 2,5148.0,No,16-30 km,3,4,0,Active
+EMP-1036,Operations,Mid,6.0,Band 2,4995.0,Yes,0-5 km,1,3,0,Active
+EMP-1037,Human Resources,Mid,1.3,Band 2,5435.0,No,16-30 km,4,1,1,Left
+EMP-1038,Finance,Entry,2.0,Band 1,3772.0,No,0-5 km,4,1,0,Active
+EMP-1039,Operations,Mid,2.0,Band 2,4657.0,Yes,30+ km,1,3,0,Active
+EMP-1040,Operations,Senior,4.1,Band 3,9049.0,Yes,16-30 km,2,4,1,Left
+EMP-1041,Human Resources,Mid,9.0,Band 2,5876.0,No,0-5 km,4,3,0,Active
+EMP-1042,Operations,Mid,7.4,Band 2,6439.0,No,16-30 km,3,1,0,Active
+EMP-1043,Customer Support,Mid,3.1,Band 2,5057.0,No,6-15 km,4,3,0,Active
+EMP-1044,Sales,Senior,7.7,Band 3,8217.0,No,0-5 km,3,3,0,Active
+EMP-1045,Engineering,Mid,4.0,Band 2,5371.0,No,6-15 km,3,2,0,Active
+EMP-1046,Engineering,Senior,5.6,Band 3,9591.0,No,0-5 km,3,3,0,Active
+EMP-1047,Customer Support,Senior,8.2,Band 3,8894.0,No,6-15 km,2,3,0,Active
+EMP-1048,Operations,Entry,3.1,Band 1,3310.0,No,16-30 km,4,4,1,Left
+EMP-1049,Operations,Mid,3.1,Band 2,4575.0,No,16-30 km,2,1,1,Left
+EMP-1050,Finance,Senior,8.2,Band 3,9439.0,No,30+ km,3,3,0,Active
+EMP-1051,Customer Support,Senior,3.4,Band 3,8147.0,No,0-5 km,3,3,0,Active
+EMP-1052,Finance,Senior,3.3,Band 3,9291.0,No,6-15 km,2,2,0,Active
+EMP-1053,Sales,Mid,4.1,Band 2,5049.0,No,6-15 km,4,3,0,Active
+EMP-1054,Operations,Mid,4.0,Band 2,4947.0,No,0-5 km,3,2,0,Active
+EMP-1055,Customer Support,Entry,3.9,Band 1,4003.0,No,30+ km,3,2,0,Active
+EMP-1056,Human Resources,Senior,7.1,Band 3,9041.0,No,16-30 km,1,4,0,Active
+EMP-1057,Engineering,Mid,6.0,Band 2,4548.0,No,6-15 km,3,3,0,Active
+EMP-1058,Sales,Senior,4.8,Band 3,7667.0,No,0-5 km,4,3,1,Left
+EMP-1059,Engineering,Mid,5.6,Band 2,5364.0,No,6-15 km,3,4,0,Active
+EMP-1060,Engineering,Mid,2.9,Band 2,4729.0,No,0-5 km,1,2,0,Active
+EMP-1061,Sales,Entry,3.9,Band 1,3042.0,No,6-15 km,4,3,0,Active
+EMP-1062,Engineering,Lead,5.8,Band 4,12539.0,No,0-5 km,3,3,0,Active
+EMP-1063,Operations,Senior,11.1,Band 3,9113.0,No,6-15 km,2,2,0,Active
+EMP-1064,Customer Support,Entry,1.7,Band 1,2928.0,Yes,0-5 km,3,2,1,Left
+EMP-1065,Operations,Entry,2.6,Band 1,3696.0,Yes,6-15 km,3,3,1,Left
+EMP-1066,Sales,Entry,2.7,Band 1,3817.0,No,6-15 km,4,4,0,Active
+EMP-1067,Customer Support,Mid,6.0,Band 2,5846.0,No,0-5 km,3,1,0,Active
+EMP-1068,Engineering,Mid,0.9,Band 2,4341.0,No,6-15 km,3,4,0,Active
+EMP-1069,Operations,Mid,1.2,Band 2,5713.0,Yes,16-30 km,2,3,1,Left
+EMP-1070,Engineering,Lead,8.9,Band 4,11871.0,No,30+ km,4,1,0,Active
+EMP-1071,Operations,Lead,3.9,Band 4,12838.0,Yes,6-15 km,3,3,1,Left
+EMP-1072,Customer Support,Entry,1.8,Band 1,4174.0,Yes,6-15 km,3,3,1,Left
+EMP-1073,Human Resources,Senior,16.0,Band 3,8511.0,No,0-5 km,4,3,0,Active
+EMP-1074,Finance,Mid,2.1,Band 2,5587.0,No,16-30 km,2,2,0,Active
+EMP-1075,Customer Support,Senior,1.5,Band 3,7046.0,No,0-5 km,2,4,0,Active
+EMP-1076,Finance,Entry,1.0,Band 1,3458.0,No,6-15 km,4,1,0,Active
+EMP-1077,Finance,Mid,8.8,Band 2,5029.0,No,0-5 km,3,4,0,Active
+EMP-1078,Sales,Mid,2.4,Band 2,6220.0,No,0-5 km,3,3,0,Active
+EMP-1079,Engineering,Mid,5.0,Band 2,5213.0,No,30+ km,2,2,0,Active
+EMP-1080,Finance,Mid,3.4,Band 2,4427.0,No,30+ km,4,2,0,Active
+EMP-1081,Sales,Mid,7.8,Band 2,5535.0,No,30+ km,4,1,0,Active
+EMP-1082,Customer Support,Entry,1.2,Band 1,4027.0,No,6-15 km,2,3,0,Active
+EMP-1083,Engineering,Mid,4.4,Band 2,5074.0,No,6-15 km,2,3,0,Active
+EMP-1084,Human Resources,Mid,2.4,Band 2,5534.0,No,0-5 km,3,3,0,Active
+EMP-1085,Finance,Senior,12.4,Band 3,8319.0,No,6-15 km,3,4,0,Active
+EMP-1086,Sales,Senior,13.9,Band 3,8700.0,No,16-30 km,2,4,0,Active
+EMP-1087,Operations,Lead,10.9,Band 4,13012.0,Yes,16-30 km,1,2,1,Left
+EMP-1088,Engineering,Senior,2.6,Band 3,7108.0,No,30+ km,3,4,0,Active
+EMP-1089,Sales,Mid,2.3,Band 2,6272.0,No,6-15 km,4,4,0,Active
+EMP-1090,Engineering,Senior,6.2,Band 3,8506.0,No,16-30 km,2,2,0,Active
+EMP-1091,Operations,Senior,6.4,Band 3,7853.0,No,30+ km,3,3,0,Active
+EMP-1092,Sales,Entry,2.0,Band 1,3092.0,No,16-30 km,3,3,0,Active
+EMP-1093,Sales,Senior,6.5,Band 3,8073.0,Yes,6-15 km,1,3,1,Left
+EMP-1094,Engineering,Entry,0.4,Band 1,2831.0,No,16-30 km,4,1,0,Active
+EMP-1095,Customer Support,Mid,3.5,Band 2,4711.0,Yes,0-5 km,3,4,0,Active
+EMP-1096,Sales,Mid,2.1,Band 2,4912.0,No,6-15 km,4,4,0,Active
+EMP-1097,Engineering,Mid,1.4,Band 2,5672.0,No,6-15 km,2,4,1,Left
+EMP-1098,Sales,Mid,1.2,Band 2,6194.0,No,6-15 km,3,1,1,Left
+EMP-1099,Engineering,Mid,3.6,Band 2,6216.0,Yes,6-15 km,4,4,0,Active
+EMP-1100,Operations,Senior,12.1,Band 3,7197.0,Yes,16-30 km,3,3,0,Active
+EMP-1101,Customer Support,Entry,0.5,Band 1,3654.0,No,6-15 km,2,3,0,Active
+EMP-1102,Customer Support,Entry,1.0,Band 1,3360.0,No,16-30 km,4,4,0,Active
+EMP-1103,Operations,Lead,9.5,Band 4,12467.0,Yes,16-30 km,4,3,0,Active
+EMP-1104,Engineering,Entry,0.7,Band 1,3562.0,No,0-5 km,3,4,1,Left
+EMP-1105,Operations,Mid,10.0,Band 2,6380.0,Yes,16-30 km,3,3,0,Active
+EMP-1106,Customer Support,Senior,7.0,Band 3,7967.0,No,0-5 km,3,3,1,Left
+EMP-1107,Operations,Mid,7.1,Band 2,5945.0,No,6-15 km,4,3,0,Active
+EMP-1108,Operations,Senior,7.8,Band 3,8524.0,No,16-30 km,2,3,0,Active
+EMP-1109,Finance,Mid,10.0,Band 2,5116.0,No,0-5 km,2,3,0,Active
+EMP-1110,Finance,Senior,8.6,Band 3,9498.0,No,0-5 km,1,2,0,Active
+EMP-1111,Human Resources,Senior,3.7,Band 3,8248.0,No,0-5 km,3,3,0,Active
+EMP-1112,Operations,Mid,8.3,Band 2,5511.0,No,0-5 km,4,2,0,Active
+EMP-1113,Operations,Mid,6.9,Band 2,5206.0,Yes,16-30 km,2,3,1,Left
+EMP-1114,Sales,Mid,4.6,Band 2,6065.0,No,0-5 km,3,2,0,Active
+EMP-1115,Finance,Entry,1.6,Band 1,3765.0,No,6-15 km,2,4,0,Active
+EMP-1116,Sales,Mid,2.8,Band 2,4582.0,Yes,16-30 km,3,4,0,Active
+EMP-1117,Engineering,Entry,1.3,Band 1,3479.0,No,0-5 km,3,4,0,Active
+EMP-1118,Sales,Senior,7.6,Band 3,8633.0,No,0-5 km,4,3,0,Active
+EMP-1119,Operations,Mid,0.7,Band 2,4427.0,No,0-5 km,1,4,1,Left
+EMP-1120,Operations,Entry,0.6,Band 1,4156.0,No,16-30 km,3,2,0,Active
+EMP-1121,Sales,Senior,4.8,Band 3,8576.0,No,0-5 km,3,3,0,Active
+EMP-1122,Operations,Senior,2.9,Band 3,8168.0,No,16-30 km,3,3,0,Active
+EMP-1123,Customer Support,Senior,5.5,Band 3,8525.0,Yes,0-5 km,4,2,1,Left
+EMP-1124,Sales,Lead,5.6,Band 4,12202.0,No,30+ km,1,4,0,Active
+EMP-1125,Sales,Senior,8.7,Band 3,7264.0,No,30+ km,3,3,0,Active
+EMP-1126,Engineering,Mid,2.2,Band 2,5093.0,Yes,6-15 km,4,2,0,Active
+EMP-1127,Sales,Lead,8.1,Band 4,11307.0,Yes,6-15 km,2,1,0,Active
+EMP-1128,Sales,Entry,0.9,Band 1,3125.0,No,30+ km,1,3,0,Active
+EMP-1129,Engineering,Mid,5.6,Band 2,6125.0,No,6-15 km,3,3,0,Active
+EMP-1130,Engineering,Mid,1.1,Band 2,6039.0,No,6-15 km,4,3,0,Active
+EMP-1131,Operations,Entry,1.8,Band 1,3161.0,Yes,0-5 km,3,3,0,Active
+EMP-1132,Sales,Entry,2.0,Band 1,3948.0,No,0-5 km,3,2,0,Active
+EMP-1133,Engineering,Entry,0.8,Band 1,4075.0,No,6-15 km,3,4,1,Left
+EMP-1134,Engineering,Entry,0.7,Band 1,2895.0,No,30+ km,4,3,1,Left
+EMP-1135,Sales,Lead,6.5,Band 4,10460.0,Yes,6-15 km,3,2,0,Active
+EMP-1136,Sales,Mid,2.3,Band 2,4826.0,Yes,16-30 km,3,3,1,Left
+EMP-1137,Engineering,Entry,2.0,Band 1,3689.0,No,30+ km,2,4,1,Left
+EMP-1138,Sales,Mid,1.5,Band 2,5409.0,Yes,16-30 km,2,3,1,Left
+EMP-1139,Sales,Lead,5.7,Band 4,13109.0,No,30+ km,3,4,0,Active
+EMP-1140,Operations,Senior,5.4,Band 3,9563.0,Yes,6-15 km,2,3,0,Active
+EMP-1141,Customer Support,Senior,3.4,Band 3,8407.0,No,16-30 km,1,3,0,Active
+EMP-1142,Customer Support,Lead,2.9,Band 4,11989.0,Yes,6-15 km,3,4,0,Active
+EMP-1143,Engineering,Senior,3.7,Band 3,9211.0,No,6-15 km,3,2,0,Active
+EMP-1144,Sales,Entry,0.7,Band 1,3093.0,No,6-15 km,2,4,1,Left
+EMP-1145,Human Resources,Mid,1.8,Band 2,4975.0,No,0-5 km,2,4,0,Active
+EMP-1146,Finance,Mid,3.4,Band 2,6016.0,No,6-15 km,2,3,0,Active
+EMP-1147,Engineering,Lead,4.3,Band 4,13630.0,No,6-15 km,4,3,0,Active
+EMP-1148,Operations,Mid,0.5,Band 2,4881.0,No,0-5 km,3,1,1,Left
+EMP-1149,Sales,Entry,1.7,Band 1,2858.0,No,6-15 km,3,4,0,Active
+EMP-1150,Customer Support,Senior,2.7,Band 3,9180.0,Yes,0-5 km,3,2,1,Left
+EMP-1151,Sales,Mid,5.1,Band 2,5532.0,Yes,16-30 km,4,3,1,Left
+EMP-1152,Finance,Senior,6.8,Band 3,8254.0,No,0-5 km,3,3,0,Active
+EMP-1153,Sales,Mid,1.6,Band 2,5716.0,No,6-15 km,3,4,0,Active
+EMP-1154,Customer Support,Mid,1.4,Band 2,5406.0,No,0-5 km,1,4,0,Active
+EMP-1155,Customer Support,Senior,6.7,Band 3,7697.0,No,16-30 km,3,1,0,Active
+EMP-1156,Engineering,Entry,2.2,Band 1,3793.0,No,16-30 km,4,3,0,Active
+EMP-1157,Finance,Entry,2.3,Band 1,3363.0,Yes,16-30 km,3,4,1,Left
+EMP-1158,Finance,Entry,0.9,Band 1,4000.0,No,6-15 km,1,1,0,Active
+EMP-1159,Engineering,Mid,4.1,Band 2,5298.0,Yes,0-5 km,2,4,0,Active
+EMP-1160,Engineering,Senior,6.6,Band 3,7948.0,No,6-15 km,3,3,0,Active
+EMP-1161,Customer Support,Entry,0.3,Band 1,3222.0,Yes,6-15 km,2,3,0,Active
+EMP-1162,Sales,Senior,6.5,Band 3,7261.0,No,16-30 km,3,3,0,Active
+EMP-1163,Customer Support,Lead,9.5,Band 4,11406.0,Yes,6-15 km,3,4,0,Active
+EMP-1164,Customer Support,Entry,2.4,Band 1,2862.0,No,0-5 km,2,3,0,Active
+EMP-1165,Engineering,Mid,1.4,Band 2,4642.0,No,30+ km,3,2,1,Left
+EMP-1166,Finance,Mid,1.4,Band 2,4498.0,No,6-15 km,3,1,0,Active
+EMP-1167,Sales,Senior,7.6,Band 3,8560.0,No,6-15 km,3,1,0,Active
+EMP-1168,Operations,Senior,4.2,Band 3,8435.0,No,6-15 km,2,2,0,Active
+EMP-1169,Customer Support,Senior,16.0,Band 3,7219.0,No,0-5 km,4,3,0,Active
+EMP-1170,Finance,Senior,6.4,Band 3,6837.0,Yes,6-15 km,3,3,0,Active
+EMP-1171,Customer Support,Mid,1.9,Band 2,6133.0,No,6-15 km,3,3,0,Active
+EMP-1172,Operations,Senior,14.0,Band 3,7763.0,No,0-5 km,1,2,0,Active
+EMP-1173,Finance,Lead,2.5,Band 4,13331.0,Yes,0-5 km,4,1,0,Active
+EMP-1174,Operations,Mid,3.1,Band 2,6025.0,No,30+ km,3,1,1,Left
+EMP-1175,Engineering,Mid,2.8,Band 2,5497.0,No,16-30 km,4,3,0,Active
+EMP-1176,Engineering,Entry,0.9,Band 1,3707.0,No,30+ km,4,4,0,Active
+EMP-1177,Customer Support,Entry,0.7,Band 1,3144.0,No,30+ km,3,4,0,Active
+EMP-1178,Engineering,Entry,0.6,Band 1,3970.0,No,6-15 km,3,2,0,Active
+EMP-1179,Engineering,Entry,1.1,Band 1,3204.0,No,6-15 km,2,3,0,Active
+EMP-1180,Operations,Mid,5.8,Band 2,5539.0,Yes,6-15 km,3,3,0,Active
+EMP-1181,Human Resources,Mid,4.1,Band 2,5542.0,No,0-5 km,3,2,0,Active
+EMP-1182,Sales,Senior,4.0,Band 3,7149.0,Yes,30+ km,3,2,0,Active
+EMP-1183,Human Resources,Mid,7.0,Band 2,5082.0,No,0-5 km,4,3,0,Active
+EMP-1184,Operations,Lead,12.6,Band 4,12307.0,No,0-5 km,1,1,0,Active
+EMP-1185,Sales,Entry,1.1,Band 1,3906.0,No,6-15 km,3,2,0,Active
+EMP-1186,Sales,Mid,0.9,Band 2,6121.0,No,0-5 km,3,4,0,Active
+EMP-1187,Operations,Entry,3.4,Band 1,2823.0,No,0-5 km,3,4,0,Active
+EMP-1188,Finance,Mid,2.7,Band 2,4984.0,Yes,16-30 km,3,3,0,Active
+EMP-1189,Sales,Mid,5.4,Band 2,4660.0,Yes,30+ km,2,3,1,Left
+EMP-1190,Customer Support,Lead,15.8,Band 4,12975.0,Yes,0-5 km,3,3,1,Left
+EMP-1191,Customer Support,Entry,0.2,Band 1,4172.0,No,6-15 km,3,2,0,Active
+EMP-1192,Customer Support,Mid,1.7,Band 2,6235.0,No,6-15 km,2,2,0,Active
+EMP-1193,Customer Support,Lead,9.3,Band 4,10730.0,Yes,6-15 km,3,1,0,Active
+EMP-1194,Human Resources,Entry,1.7,Band 1,4109.0,No,30+ km,3,2,0,Active
+EMP-1195,Customer Support,Entry,0.2,Band 1,3155.0,Yes,16-30 km,3,3,0,Active
+EMP-1196,Operations,Lead,11.1,Band 4,12732.0,No,30+ km,4,2,0,Active
+EMP-1197,Human Resources,Mid,1.2,Band 2,5245.0,No,16-30 km,2,4,0,Active
+EMP-1198,Finance,Lead,18.4,Band 4,12373.0,No,0-5 km,3,2,0,Active
+EMP-1199,Sales,Mid,1.5,Band 2,5505.0,No,0-5 km,2,3,0,Active
+EMP-1200,Finance,Mid,2.9,Band 2,5327.0,No,6-15 km,4,1,1,Left
+EMP-1201,Engineering,Senior,9.1,Band 3,8754.0,No,0-5 km,2,3,0,Active
+EMP-1202,Finance,Entry,2.3,Band 1,4020.0,No,0-5 km,2,4,0,Active
+EMP-1203,Operations,Senior,4.6,Band 3,9492.0,Yes,16-30 km,4,4,0,Active
+EMP-1204,Customer Support,Mid,3.2,Band 2,4860.0,No,30+ km,1,2,1,Left
+EMP-1205,Customer Support,Mid,3.0,Band 2,4634.0,No,6-15 km,4,3,0,Active
+EMP-1206,Customer Support,Entry,1.0,Band 1,3714.0,No,6-15 km,4,3,0,Active
+EMP-1207,Sales,Lead,12.9,Band 4,10286.0,Yes,16-30 km,3,3,0,Active
+EMP-1208,Operations,Entry,0.3,Band 1,2995.0,No,6-15 km,3,2,0,Active
+EMP-1209,Operations,Mid,5.0,Band 2,5562.0,No,0-5 km,3,3,0,Active
+EMP-1210,Human Resources,Senior,7.1,Band 3,9325.0,Yes,30+ km,3,1,1,Left
+EMP-1211,Sales,Senior,2.9,Band 3,6900.0,No,0-5 km,4,2,1,Left
+EMP-1212,Sales,Mid,2.9,Band 2,4338.0,No,6-15 km,3,2,0,Active
+EMP-1213,Sales,Mid,4.4,Band 2,4439.0,Yes,0-5 km,3,3,0,Active
+EMP-1214,Engineering,Mid,1.1,Band 2,5338.0,No,0-5 km,1,3,0,Active
+EMP-1215,Engineering,Senior,8.0,Band 3,9583.0,No,6-15 km,2,3,0,Active
+EMP-1216,Engineering,Lead,6.0,Band 4,10237.0,Yes,6-15 km,3,1,0,Active
+EMP-1217,Sales,Senior,3.6,Band 3,8477.0,No,16-30 km,4,3,0,Active
+EMP-1218,Sales,Mid,2.2,Band 2,4821.0,No,6-15 km,4,2,0,Active
+EMP-1219,Operations,Entry,1.2,Band 1,3306.0,Yes,16-30 km,4,4,0,Active
+EMP-1220,Sales,Senior,3.6,Band 3,7454.0,No,0-5 km,3,4,0,Active
+EMP-1221,Operations,Senior,8.2,Band 3,7211.0,No,16-30 km,4,3,0,Active
+EMP-1222,Customer Support,Entry,0.3,Band 1,3658.0,No,16-30 km,3,3,1,Left
+EMP-1223,Finance,Entry,1.6,Band 1,3870.0,No,0-5 km,4,4,0,Active
+EMP-1224,Engineering,Entry,0.5,Band 1,3098.0,No,16-30 km,4,2,0,Active
+EMP-1225,Operations,Senior,8.0,Band 3,7471.0,No,16-30 km,3,3,0,Active
+EMP-1226,Sales,Entry,0.6,Band 1,3049.0,Yes,6-15 km,2,3,1,Left
+EMP-1227,Engineering,Entry,2.9,Band 1,3451.0,No,6-15 km,3,4,0,Active
+EMP-1228,Engineering,Entry,0.5,Band 1,3942.0,No,16-30 km,4,1,1,Left
+EMP-1229,Engineering,Mid,3.3,Band 2,5483.0,No,0-5 km,3,3,1,Left
+EMP-1230,Human Resources,Entry,0.7,Band 1,2897.0,No,16-30 km,1,1,1,Left
+EMP-1231,Customer Support,Entry,0.8,Band 1,3799.0,Yes,16-30 km,4,3,0,Active
+EMP-1232,Sales,Mid,1.3,Band 2,6203.0,Yes,0-5 km,4,3,0,Active
+EMP-1233,Customer Support,Entry,1.2,Band 1,3009.0,No,6-15 km,3,3,0,Active
+EMP-1234,Sales,Lead,12.5,Band 4,11995.0,No,16-30 km,3,4,0,Active
+EMP-1235,Sales,Lead,11.6,Band 4,13548.0,No,16-30 km,3,3,0,Active
+EMP-1236,Human Resources,Senior,4.8,Band 3,9304.0,No,0-5 km,2,4,0,Active
+EMP-1237,Customer Support,Lead,9.2,Band 4,11213.0,Yes,0-5 km,3,3,0,Active
+EMP-1238,Sales,Mid,6.0,Band 2,5784.0,No,30+ km,3,1,0,Active
+EMP-1239,Engineering,Mid,5.6,Band 2,6123.0,No,6-15 km,3,3,0,Active
+EMP-1240,Operations,Entry,2.5,Band 1,3383.0,No,0-5 km,3,2,0,Active
+EMP-1241,Engineering,Entry,0.2,Band 1,3377.0,No,0-5 km,3,4,1,Left
+EMP-1242,Customer Support,Senior,2.7,Band 3,6954.0,No,6-15 km,1,2,0,Active
+EMP-1243,Engineering,Entry,1.4,Band 1,3394.0,No,16-30 km,3,4,0,Active
+EMP-1244,Engineering,Mid,1.9,Band 2,6095.0,No,16-30 km,4,3,0,Active
+EMP-1245,Customer Support,Senior,4.5,Band 3,8574.0,Yes,6-15 km,3,4,0,Active
+EMP-1246,Engineering,Lead,6.1,Band 4,11238.0,No,6-15 km,4,2,0,Active
+EMP-1247,Sales,Mid,4.2,Band 2,4366.0,No,6-15 km,3,2,0,Active
+EMP-1248,Engineering,Mid,2.0,Band 2,6096.0,No,0-5 km,3,4,0,Active
+EMP-1249,Operations,Mid,2.9,Band 2,4758.0,No,0-5 km,4,2,0,Active
+EMP-1250,Customer Support,Mid,7.3,Band 2,5995.0,No,0-5 km,1,4,1,Left
+EMP-1251,Human Resources,Lead,9.3,Band 4,13364.0,Yes,0-5 km,4,4,1,Left
+EMP-1252,Human Resources,Entry,4.2,Band 1,3360.0,No,16-30 km,1,3,0,Active
+EMP-1253,Human Resources,Lead,2.6,Band 4,12732.0,No,6-15 km,1,4,0,Active
+EMP-1254,Finance,Mid,3.6,Band 2,4534.0,No,30+ km,3,4,0,Active
+EMP-1255,Engineering,Lead,2.5,Band 4,10678.0,No,0-5 km,2,2,0,Active
+EMP-1256,Engineering,Senior,3.3,Band 3,9584.0,Yes,6-15 km,2,1,1,Left
+EMP-1257,Engineering,Lead,4.9,Band 4,12577.0,No,6-15 km,2,4,0,Active
+EMP-1258,Human Resources,Mid,7.8,Band 2,4495.0,Yes,6-15 km,1,2,1,Left
+EMP-1259,Sales,Mid,1.6,Band 2,4426.0,No,0-5 km,4,2,0,Active
+EMP-1260,Operations,Entry,2.1,Band 1,3385.0,No,16-30 km,2,4,0,Active
+EMP-1261,Sales,Mid,3.4,Band 2,5392.0,Yes,0-5 km,2,4,0,Active
+EMP-1262,Operations,Entry,0.7,Band 1,2800.0,Yes,6-15 km,3,3,1,Left
+EMP-1263,Sales,Entry,0.6,Band 1,3151.0,No,6-15 km,3,3,0,Active
+EMP-1264,Engineering,Entry,1.5,Band 1,4133.0,No,6-15 km,2,4,0,Active
+EMP-1265,Operations,Lead,13.5,Band 4,10769.0,Yes,6-15 km,3,3,0,Active
+EMP-1266,Finance,Entry,0.3,Band 1,2865.0,No,30+ km,3,2,0,Active
+EMP-1267,Operations,Entry,1.0,Band 1,3435.0,Yes,0-5 km,3,3,1,Left
+EMP-1268,Finance,Mid,7.8,Band 2,5571.0,Yes,16-30 km,3,2,0,Active
+EMP-1269,Operations,Mid,1.5,Band 2,6434.0,No,16-30 km,3,4,0,Active
+EMP-1270,Engineering,Mid,4.6,Band 2,5404.0,Yes,30+ km,3,3,1,Left
+EMP-1271,Sales,Entry,0.4,Band 1,3676.0,Yes,6-15 km,3,4,1,Left
+EMP-1272,Customer Support,Senior,3.1,Band 3,7373.0,Yes,6-15 km,2,2,0,Active
+EMP-1273,Operations,Entry,2.2,Band 1,3694.0,No,16-30 km,3,2,1,Left
+EMP-1274,Engineering,Entry,2.0,Band 1,3459.0,Yes,30+ km,3,2,0,Active
+EMP-1275,Operations,Senior,8.4,Band 3,7695.0,No,6-15 km,3,3,0,Active
+EMP-1276,Engineering,Senior,6.9,Band 3,7503.0,No,16-30 km,4,3,0,Active
+EMP-1277,Sales,Mid,1.0,Band 2,5478.0,No,0-5 km,3,3,0,Active
+EMP-1278,Operations,Senior,6.2,Band 3,6986.0,No,6-15 km,2,3,0,Active
+EMP-1279,Finance,Entry,2.8,Band 1,3931.0,No,0-5 km,3,1,0,Active
+EMP-1280,Human Resources,Senior,4.1,Band 3,8236.0,No,0-5 km,2,4,0,Active
+EMP-1281,Sales,Senior,4.5,Band 3,8647.0,Yes,6-15 km,3,4,0,Active
+EMP-1282,Engineering,Mid,3.9,Band 2,5427.0,No,6-15 km,2,3,0,Active
+EMP-1283,Customer Support,Entry,2.0,Band 1,3142.0,No,6-15 km,4,3,0,Active
+EMP-1284,Finance,Senior,6.6,Band 3,8629.0,No,30+ km,3,4,0,Active
+EMP-1285,Engineering,Mid,2.1,Band 2,4746.0,Yes,6-15 km,1,2,1,Left
+EMP-1286,Operations,Senior,2.4,Band 3,7346.0,Yes,0-5 km,4,3,0,Active
+EMP-1287,Customer Support,Entry,1.0,Band 1,3453.0,Yes,16-30 km,2,4,0,Active
+EMP-1288,Customer Support,Mid,3.6,Band 2,6127.0,Yes,0-5 km,3,2,0,Active
+EMP-1289,Finance,Entry,1.0,Band 1,4131.0,No,6-15 km,3,4,0,Active
+EMP-1290,Engineering,Senior,16.0,Band 3,7047.0,No,6-15 km,2,4,0,Active
+EMP-1291,Customer Support,Senior,7.3,Band 3,9503.0,Yes,16-30 km,3,4,1,Left
+EMP-1292,Operations,Lead,13.3,Band 4,12830.0,No,0-5 km,2,3,0,Active
+EMP-1293,Human Resources,Entry,0.7,Band 1,3652.0,No,16-30 km,2,2,1,Left
+EMP-1294,Engineering,Mid,4.1,Band 2,6051.0,No,0-5 km,1,1,0,Active
+EMP-1295,Engineering,Mid,0.5,Band 2,5776.0,No,0-5 km,4,3,0,Active
+EMP-1296,Operations,Mid,0.5,Band 2,5888.0,No,30+ km,2,2,0,Active
+EMP-1297,Operations,Entry,0.5,Band 1,3321.0,No,6-15 km,1,2,1,Left
+EMP-1298,Human Resources,Senior,8.7,Band 3,9308.0,No,0-5 km,3,3,0,Active
+EMP-1299,Finance,Entry,5.0,Band 1,3578.0,No,30+ km,1,4,0,Active
+EMP-1300,Engineering,Senior,16.0,Band 3,8099.0,No,6-15 km,2,1,0,Active
+EMP-1301,Engineering,Entry,0.8,Band 1,3694.0,No,16-30 km,3,2,0,Active
+EMP-1302,Human Resources,Entry,0.6,Band 1,3476.0,No,16-30 km,3,4,0,Active
+EMP-1303,Human Resources,Mid,0.8,Band 2,4933.0,Yes,16-30 km,2,1,0,Active
+EMP-1304,Human Resources,Lead,9.5,Band 4,12218.0,Yes,16-30 km,4,4,0,Active
+EMP-1305,Sales,Mid,4.1,Band 2,4575.0,Yes,0-5 km,3,4,1,Left
+EMP-1306,Sales,Mid,3.0,Band 2,5121.0,Yes,6-15 km,3,4,1,Left
+EMP-1307,Sales,Entry,1.3,Band 1,3133.0,Yes,6-15 km,3,1,1,Left
+EMP-1308,Sales,Senior,4.9,Band 3,7713.0,No,16-30 km,3,3,0,Active
+EMP-1309,Engineering,Mid,4.5,Band 2,5550.0,Yes,6-15 km,2,3,1,Left
+EMP-1310,Operations,Lead,4.7,Band 4,12744.0,No,0-5 km,2,3,0,Active
+EMP-1311,Sales,Senior,5.4,Band 3,9264.0,No,6-15 km,4,3,0,Active
+EMP-1312,Sales,Senior,15.8,Band 3,7451.0,No,0-5 km,3,4,0,Active
+EMP-1313,Sales,Entry,4.2,Band 1,3113.0,No,0-5 km,2,2,1,Left
+EMP-1314,Operations,Senior,4.6,Band 3,7860.0,No,0-5 km,2,1,0,Active
+EMP-1315,Sales,Entry,0.8,Band 1,3962.0,Yes,0-5 km,1,4,1,Left
+EMP-1316,Customer Support,Mid,4.8,Band 2,5765.0,No,6-15 km,3,4,0,Active
+EMP-1317,Engineering,Mid,6.3,Band 2,5703.0,Yes,6-15 km,2,4,1,Left
+EMP-1318,Engineering,Lead,7.2,Band 4,13505.0,No,6-15 km,4,3,0,Active
+EMP-1319,Customer Support,Senior,6.2,Band 3,7752.0,Yes,0-5 km,3,1,1,Left
+EMP-1320,Engineering,Entry,0.9,Band 1,3480.0,No,6-15 km,2,4,0,Active
+EMP-1321,Sales,Lead,5.5,Band 4,9898.0,No,30+ km,3,3,0,Active
+EMP-1322,Finance,Entry,0.7,Band 1,3463.0,Yes,0-5 km,2,1,1,Left
+EMP-1323,Sales,Senior,6.2,Band 3,7562.0,Yes,6-15 km,3,2,1,Left
+EMP-1324,Customer Support,Senior,6.4,Band 3,8447.0,No,6-15 km,3,3,0,Active
+EMP-1325,Finance,Entry,3.5,Band 1,3353.0,No,6-15 km,3,3,0,Active
+EMP-1326,Engineering,Senior,4.4,Band 3,7542.0,No,6-15 km,3,2,0,Active
+EMP-1327,Human Resources,Mid,3.5,Band 2,4528.0,No,6-15 km,3,4,0,Active
+EMP-1328,Finance,Mid,4.6,Band 2,5409.0,No,6-15 km,4,1,0,Active
+EMP-1329,Customer Support,Mid,1.2,Band 2,5960.0,No,30+ km,3,3,0,Active
+EMP-1330,Operations,Mid,3.5,Band 2,4905.0,Yes,16-30 km,3,4,0,Active
+EMP-1331,Engineering,Senior,7.3,Band 3,9159.0,No,6-15 km,3,4,0,Active
+EMP-1332,Engineering,Lead,12.9,Band 4,13629.0,No,30+ km,4,3,0,Active
+EMP-1333,Sales,Lead,10.2,Band 4,10276.0,No,0-5 km,3,3,0,Active
+EMP-1334,Sales,Entry,2.8,Band 1,3980.0,No,0-5 km,2,2,0,Active
+EMP-1335,Customer Support,Mid,3.8,Band 2,4873.0,No,0-5 km,1,3,1,Left
+EMP-1336,Sales,Senior,5.8,Band 3,8859.0,No,6-15 km,3,3,0,Active
+EMP-1337,Customer Support,Mid,5.3,Band 2,5504.0,No,30+ km,3,4,0,Active
+EMP-1338,Operations,Entry,0.2,Band 1,4179.0,Yes,0-5 km,3,2,1,Left
+EMP-1339,Operations,Senior,6.4,Band 3,8351.0,No,16-30 km,3,3,0,Active
+EMP-1340,Engineering,Mid,4.4,Band 2,4729.0,No,0-5 km,3,4,0,Active
+EMP-1341,Sales,Entry,2.9,Band 1,3211.0,Yes,30+ km,2,2,1,Left
+EMP-1342,Engineering,Mid,1.2,Band 2,4817.0,No,6-15 km,2,3,0,Active
+EMP-1343,Engineering,Lead,11.3,Band 4,13606.0,No,6-15 km,1,3,0,Active
+EMP-1344,Customer Support,Mid,2.5,Band 2,5036.0,No,0-5 km,2,3,0,Active
+EMP-1345,Human Resources,Mid,3.3,Band 2,5855.0,Yes,30+ km,2,3,0,Active
+EMP-1346,Operations,Lead,5.5,Band 4,12478.0,Yes,30+ km,2,2,0,Active
+EMP-1347,Sales,Mid,2.5,Band 2,5875.0,Yes,6-15 km,2,4,1,Left
+EMP-1348,Engineering,Senior,3.6,Band 3,6982.0,Yes,6-15 km,2,4,0,Active
+EMP-1349,Finance,Entry,3.0,Band 1,4193.0,No,16-30 km,2,4,0,Active
+EMP-1350,Customer Support,Mid,4.2,Band 2,4768.0,No,0-5 km,3,3,0,Active
+EMP-1351,Customer Support,Lead,10.5,Band 4,11459.0,Yes,0-5 km,3,1,1,Left
+EMP-1352,Engineering,Lead,4.5,Band 4,11755.0,No,16-30 km,3,4,0,Active
+EMP-1353,Finance,Mid,1.3,Band 2,4896.0,No,16-30 km,3,2,1,Left
+EMP-1354,Engineering,Lead,9.6,Band 4,12379.0,No,30+ km,3,3,0,Active
+EMP-1355,Finance,Mid,1.0,Band 2,5539.0,No,16-30 km,3,4,0,Active
+EMP-1356,Finance,Mid,8.6,Band 2,5622.0,No,6-15 km,2,3,0,Active
+EMP-1357,Engineering,Lead,4.1,Band 4,12296.0,No,16-30 km,2,2,0,Active
+EMP-1358,Sales,Mid,3.9,Band 2,5058.0,No,16-30 km,2,4,0,Active
+EMP-1359,Operations,Mid,10.0,Band 2,6183.0,Yes,16-30 km,4,1,0,Active
+EMP-1360,Operations,Entry,1.7,Band 1,2914.0,Yes,30+ km,4,4,0,Active
+EMP-1361,Sales,Mid,0.6,Band 2,5158.0,No,0-5 km,3,3,0,Active
+EMP-1362,Sales,Lead,8.7,Band 4,11984.0,No,6-15 km,3,3,0,Active
+EMP-1363,Human Resources,Mid,2.0,Band 2,6416.0,No,16-30 km,2,2,0,Active
+EMP-1364,Human Resources,Lead,4.1,Band 4,13402.0,No,6-15 km,2,3,0,Active
+EMP-1365,Customer Support,Senior,16.0,Band 3,7620.0,No,6-15 km,1,4,0,Active
+EMP-1366,Engineering,Senior,10.4,Band 3,7986.0,No,6-15 km,4,3,0,Active
+EMP-1367,Operations,Senior,10.1,Band 3,9050.0,No,16-30 km,4,4,0,Active
+EMP-1368,Customer Support,Mid,1.2,Band 2,5372.0,No,30+ km,4,2,0,Active
+EMP-1369,Operations,Mid,7.3,Band 2,6047.0,No,6-15 km,1,3,0,Active
+EMP-1370,Sales,Mid,4.6,Band 2,4453.0,Yes,16-30 km,3,4,0,Active
+EMP-1371,Human Resources,Entry,0.2,Band 1,3860.0,No,6-15 km,3,2,0,Active
+EMP-1372,Sales,Mid,3.6,Band 2,5637.0,Yes,16-30 km,3,4,0,Active
+EMP-1373,Operations,Entry,3.5,Band 1,3117.0,Yes,30+ km,2,4,0,Active
+EMP-1374,Engineering,Lead,3.1,Band 4,10445.0,No,0-5 km,3,4,0,Active
+EMP-1375,Human Resources,Mid,4.5,Band 2,4751.0,No,0-5 km,1,1,0,Active
+EMP-1376,Sales,Lead,6.8,Band 4,12926.0,No,0-5 km,2,3,0,Active
+EMP-1377,Customer Support,Mid,1.7,Band 2,6227.0,No,0-5 km,4,2,0,Active
+EMP-1378,Engineering,Senior,3.2,Band 3,7197.0,No,16-30 km,4,2,0,Active
+EMP-1379,Sales,Lead,10.9,Band 4,11212.0,No,16-30 km,3,1,1,Left
+EMP-1380,Engineering,Mid,3.4,Band 2,4588.0,No,6-15 km,2,2,0,Active
+EMP-1381,Human Resources,Senior,3.3,Band 3,7200.0,No,6-15 km,4,1,0,Active
+EMP-1382,Sales,Senior,7.0,Band 3,9533.0,No,6-15 km,3,1,1,Left
+EMP-1383,Operations,Entry,0.2,Band 1,3880.0,No,0-5 km,3,3,0,Active
+EMP-1384,Operations,Entry,0.8,Band 1,4120.0,No,0-5 km,2,3,0,Active
+EMP-1385,Engineering,Entry,0.9,Band 1,3486.0,No,6-15 km,4,1,0,Active
+EMP-1386,Sales,Mid,2.6,Band 2,5819.0,Yes,6-15 km,4,3,0,Active
+EMP-1387,Engineering,Lead,15.8,Band 4,12055.0,No,6-15 km,4,1,1,Left
+EMP-1388,Sales,Senior,6.2,Band 3,7359.0,No,0-5 km,4,4,0,Active
+EMP-1389,Customer Support,Mid,6.9,Band 2,6292.0,Yes,30+ km,4,2,0,Active
+EMP-1390,Engineering,Senior,3.3,Band 3,8805.0,No,30+ km,4,3,0,Active
+EMP-1391,Engineering,Mid,2.0,Band 2,6221.0,Yes,16-30 km,4,3,0,Active
+EMP-1392,Customer Support,Lead,9.5,Band 4,12627.0,No,30+ km,3,3,1,Left
+EMP-1393,Customer Support,Entry,1.0,Band 1,3471.0,No,30+ km,3,2,1,Left
+EMP-1394,Sales,Mid,0.5,Band 2,6326.0,No,6-15 km,1,3,1,Left
+EMP-1395,Operations,Entry,0.4,Band 1,3067.0,No,30+ km,3,1,1,Left
+EMP-1396,Engineering,Mid,1.9,Band 2,4638.0,No,6-15 km,3,3,0,Active
+EMP-1397,Customer Support,Entry,0.7,Band 1,3565.0,No,0-5 km,2,1,1,Left
+EMP-1398,Engineering,Senior,4.5,Band 3,7238.0,No,6-15 km,3,1,0,Active
+EMP-1399,Operations,Mid,3.1,Band 2,5936.0,Yes,0-5 km,4,3,0,Active
+EMP-1400,Customer Support,Senior,2.7,Band 3,8960.0,No,0-5 km,4,3,0,Active
+EMP-1401,Operations,Entry,0.5,Band 1,3048.0,No,0-5 km,4,3,0,Active
+EMP-1402,Customer Support,Senior,4.0,Band 3,8860.0,Yes,16-30 km,3,3,0,Active
+EMP-1403,Customer Support,Mid,3.3,Band 2,5979.0,No,16-30 km,3,3,0,Active
+EMP-1404,Customer Support,Senior,2.7,Band 3,8486.0,No,6-15 km,2,3,0,Active
+EMP-1405,Sales,Entry,1.5,Band 1,2889.0,No,16-30 km,2,3,0,Active
+EMP-1406,Engineering,Entry,3.5,Band 1,3891.0,No,16-30 km,3,4,0,Active
+EMP-1407,Customer Support,Mid,8.3,Band 2,4629.0,No,6-15 km,1,2,0,Active
+EMP-1408,Engineering,Entry,0.3,Band 1,3798.0,No,16-30 km,1,3,1,Left
+EMP-1409,Operations,Senior,1.6,Band 3,8194.0,No,16-30 km,4,4,0,Active
+EMP-1410,Finance,Mid,3.3,Band 2,5714.0,No,6-15 km,4,3,0,Active
+EMP-1411,Operations,Lead,10.2,Band 4,12710.0,No,30+ km,2,3,0,Active
+EMP-1412,Sales,Mid,8.2,Band 2,4549.0,No,0-5 km,4,4,0,Active
+EMP-1413,Engineering,Lead,3.6,Band 4,11608.0,No,30+ km,1,4,0,Active
+EMP-1414,Operations,Entry,1.0,Band 1,3485.0,No,30+ km,1,4,1,Left
+EMP-1415,Sales,Mid,4.0,Band 2,5395.0,No,6-15 km,2,3,0,Active
+EMP-1416,Operations,Mid,3.5,Band 2,6291.0,Yes,0-5 km,3,3,0,Active
+EMP-1417,Engineering,Entry,0.5,Band 1,4141.0,Yes,6-15 km,4,4,0,Active
+EMP-1418,Engineering,Lead,6.0,Band 4,10190.0,Yes,16-30 km,4,2,0,Active
+EMP-1419,Operations,Mid,2.6,Band 2,6158.0,Yes,0-5 km,2,3,0,Active
+EMP-1420,Sales,Entry,0.7,Band 1,2856.0,No,6-15 km,3,1,0,Active
+EMP-1421,Engineering,Entry,2.6,Band 1,3304.0,No,30+ km,3,3,0,Active
+EMP-1422,Sales,Mid,2.1,Band 2,5279.0,Yes,6-15 km,3,3,1,Left
+EMP-1423,Customer Support,Entry,2.4,Band 1,2940.0,No,16-30 km,3,3,0,Active
+EMP-1424,Operations,Mid,4.2,Band 2,4957.0,No,0-5 km,2,4,0,Active
+EMP-1425,Customer Support,Senior,16.0,Band 3,9240.0,No,0-5 km,4,4,0,Active
+EMP-1426,Sales,Senior,4.6,Band 3,9397.0,No,0-5 km,3,4,0,Active
+EMP-1427,Customer Support,Lead,13.1,Band 4,9976.0,Yes,0-5 km,2,4,0,Active
+EMP-1428,Human Resources,Entry,0.9,Band 1,3291.0,No,30+ km,3,4,0,Active
+EMP-1429,Operations,Senior,7.9,Band 3,8036.0,No,16-30 km,3,2,0,Active
+EMP-1430,Engineering,Mid,3.1,Band 2,5493.0,No,6-15 km,3,4,0,Active
+EMP-1431,Finance,Mid,2.0,Band 2,5508.0,No,0-5 km,3,1,0,Active
+EMP-1432,Sales,Lead,2.5,Band 4,12399.0,No,16-30 km,3,3,0,Active
+EMP-1433,Sales,Mid,1.5,Band 2,6288.0,No,30+ km,3,3,0,Active
+EMP-1434,Customer Support,Entry,1.0,Band 1,3971.0,Yes,6-15 km,2,4,0,Active
+EMP-1435,Sales,Senior,6.2,Band 3,8999.0,No,6-15 km,4,4,0,Active
+EMP-1436,Engineering,Entry,2.3,Band 1,3439.0,No,16-30 km,2,3,0,Active
+EMP-1437,Customer Support,Entry,4.4,Band 1,4183.0,No,16-30 km,1,2,0,Active
+EMP-1438,Sales,Senior,9.2,Band 3,8668.0,No,6-15 km,3,4,0,Active
+EMP-1439,Customer Support,Mid,2.5,Band 2,6159.0,No,6-15 km,4,2,0,Active
+EMP-1440,Customer Support,Mid,4.3,Band 2,5933.0,No,6-15 km,3,4,0,Active
+EMP-1441,Sales,Entry,1.1,Band 1,4179.0,Yes,6-15 km,3,3,0,Active
+EMP-1442,Operations,Senior,7.0,Band 3,6939.0,No,0-5 km,1,1,0,Active
+EMP-1443,Operations,Mid,3.9,Band 2,5345.0,No,0-5 km,1,3,0,Active
+EMP-1444,Engineering,Senior,7.9,Band 3,9566.0,Yes,0-5 km,3,2,1,Left
+EMP-1445,Human Resources,Entry,0.2,Band 1,3542.0,No,16-30 km,2,3,0,Active
+EMP-1446,Engineering,Entry,3.3,Band 1,3132.0,No,16-30 km,3,4,0,Active
+EMP-1447,Engineering,Entry,1.8,Band 1,4160.0,No,16-30 km,2,4,0,Active
+EMP-1448,Engineering,Senior,3.1,Band 3,8284.0,No,16-30 km,4,3,0,Active
+EMP-1449,Engineering,Mid,1.3,Band 2,6028.0,No,6-15 km,2,3,0,Active
+EMP-1450,Operations,Senior,9.9,Band 3,8187.0,Yes,6-15 km,1,2,0,Active
+EMP-1451,Customer Support,Senior,16.0,Band 3,9196.0,No,6-15 km,4,4,0,Active
+EMP-1452,Human Resources,Mid,1.6,Band 2,6223.0,No,0-5 km,1,4,0,Active
+EMP-1453,Human Resources,Mid,1.6,Band 2,4391.0,Yes,16-30 km,1,3,1,Left
+EMP-1454,Finance,Mid,4.1,Band 2,5525.0,No,30+ km,3,4,0,Active
+EMP-1455,Sales,Senior,6.4,Band 3,8684.0,No,0-5 km,4,3,0,Active
+EMP-1456,Customer Support,Mid,4.9,Band 2,4448.0,No,0-5 km,3,3,0,Active
+EMP-1457,Engineering,Senior,2.4,Band 3,7553.0,No,0-5 km,2,3,0,Active
+EMP-1458,Customer Support,Lead,11.0,Band 4,13227.0,No,6-15 km,3,3,0,Active
+EMP-1459,Sales,Entry,0.3,Band 1,2943.0,Yes,0-5 km,2,3,1,Left
+EMP-1460,Human Resources,Mid,4.5,Band 2,6319.0,No,16-30 km,3,3,0,Active
+EMP-1461,Operations,Mid,5.5,Band 2,4590.0,No,6-15 km,3,3,0,Active
+EMP-1462,Sales,Entry,2.6,Band 1,3205.0,No,0-5 km,3,1,0,Active
+EMP-1463,Sales,Mid,3.2,Band 2,4649.0,No,30+ km,2,4,0,Active
+EMP-1464,Customer Support,Senior,2.1,Band 3,9307.0,No,6-15 km,4,4,0,Active
+EMP-1465,Operations,Mid,2.0,Band 2,4422.0,No,16-30 km,2,4,0,Active
+EMP-1466,Finance,Lead,3.6,Band 4,12535.0,Yes,16-30 km,4,3,0,Active
+EMP-1467,Human Resources,Entry,1.1,Band 1,4009.0,No,30+ km,2,2,1,Left
+EMP-1468,Operations,Lead,3.0,Band 4,11617.0,No,0-5 km,3,4,0,Active
+EMP-1469,Engineering,Entry,2.0,Band 1,4088.0,Yes,0-5 km,3,3,1,Left
+EMP-1470,Engineering,Mid,0.6,Band 2,5263.0,No,30+ km,4,4,0,Active
+EMP-1471,Finance,Senior,7.8,Band 3,7684.0,No,0-5 km,4,3,0,Active
+EMP-1472,Finance,Mid,0.5,Band 2,4988.0,No,30+ km,3,3,0,Active
+EMP-1473,Human Resources,Lead,6.8,Band 4,12748.0,No,0-5 km,1,2,0,Active
+EMP-1474,Engineering,Senior,15.3,Band 3,7642.0,No,16-30 km,1,4,0,Active
+EMP-1475,Operations,Mid,5.1,Band 2,5149.0,No,6-15 km,1,2,0,Active
+EMP-1476,Sales,Mid,5.1,Band 2,4959.0,No,16-30 km,3,3,0,Active
+EMP-1477,Operations,Mid,7.3,Band 2,5833.0,No,16-30 km,3,3,0,Active
+EMP-1478,Sales,Mid,2.5,Band 2,5247.0,No,16-30 km,2,3,1,Left
+EMP-1479,Customer Support,Senior,8.1,Band 3,8233.0,No,0-5 km,2,2,1,Left
+EMP-1480,Sales,Mid,1.5,Band 2,4486.0,No,0-5 km,3,1,0,Active
+EMP-1481,Engineering,Entry,0.6,Band 1,3854.0,Yes,6-15 km,1,2,1,Left
+EMP-1482,Engineering,Senior,3.1,Band 3,8910.0,No,0-5 km,2,2,0,Active
+EMP-1483,Customer Support,Entry,0.9,Band 1,3171.0,No,0-5 km,4,1,0,Active
+EMP-1484,Customer Support,Mid,4.1,Band 2,4378.0,Yes,0-5 km,2,2,0,Active
+EMP-1485,Sales,Entry,0.2,Band 1,3456.0,Yes,0-5 km,1,1,1,Left
+EMP-1486,Operations,Entry,1.6,Band 1,3227.0,No,16-30 km,3,4,0,Active
+EMP-1487,Finance,Mid,4.8,Band 2,6192.0,No,16-30 km,3,2,0,Active
+EMP-1488,Operations,Entry,0.4,Band 1,3934.0,No,30+ km,2,4,1,Left
+EMP-1489,Operations,Entry,1.9,Band 1,4148.0,No,16-30 km,3,4,0,Active
+EMP-1490,Engineering,Mid,2.5,Band 2,6312.0,No,6-15 km,2,2,0,Active
+EMP-1491,Finance,Senior,1.9,Band 3,8371.0,No,6-15 km,3,3,0,Active
+EMP-1492,Customer Support,Mid,2.3,Band 2,6224.0,No,6-15 km,3,3,0,Active
+EMP-1493,Sales,Mid,3.6,Band 2,4472.0,Yes,0-5 km,3,4,0,Active
+EMP-1494,Operations,Entry,2.4,Band 1,3097.0,Yes,6-15 km,4,3,0,Active
+EMP-1495,Finance,Senior,13.7,Band 3,8806.0,Yes,30+ km,3,1,1,Left
+EMP-1496,Finance,Entry,0.9,Band 1,3380.0,Yes,16-30 km,3,1,1,Left
+EMP-1497,Customer Support,Mid,4.4,Band 2,6066.0,No,6-15 km,4,4,0,Active
+EMP-1498,Operations,Mid,4.6,Band 2,6219.0,No,16-30 km,1,3,0,Active
+EMP-1499,Operations,Senior,16.0,Band 3,7481.0,Yes,6-15 km,4,3,1,Left
+EMP-1500,Finance,Lead,10.5,Band 4,10776.0,No,16-30 km,4,4,0,Active

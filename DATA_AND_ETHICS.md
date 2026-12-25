@@ -1,0 +1,6 @@
+# Data Provenance and Ethics Statement
+
+- **100% Synthetic Data:** Every record (`EMP-0001` through `EMP-1500`) is programmatically generated in Python (`src/generate_data.py`) using fixed random seeds for reproducibility.
+- **Strictly Non-Personal Operational Attributes:** This dataset contains **zero** employee names, emails, phone numbers, street addresses, dates of birth, government IDs, bank details, or protected/sensitive demographic attributes (no age, gender, race, ethnicity, marital status, or health fields). Only operational attributes are included: department, role level, tenure years, salary band, synthetic monthly compensation, overtime flag, commute-distance bucket, work-life score (1–4), satisfaction score (1–4), and attrition status.
+- **No External Datasets:** No Kaggle HR datasets, employer records, copyrighted assets, or third-party proprietary code are included or referenced.
+- **Ethical Analytics Principle:** Workforce analytics must safeguard privacy and avoid bias against protected groups. This project demonstrates how operational workload drivers (overtime, commute distance, compensation bands, and satisfaction scores) can guide retention planning without collecting sensitive personal attributes.

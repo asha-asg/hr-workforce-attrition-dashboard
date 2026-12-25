@@ -1,0 +1,128 @@
+{
+  "raw_rows": 1515,
+  "dropped_duplicates": 15,
+  "imputed_wlb": 24,
+  "imputed_sat": 31,
+  "clean_rows": 1500,
+  "active_headcount": 1197,
+  "separations": 303,
+  "attrition_rate_pct": 20.2,
+  "avg_tenure_years": 4.42,
+  "avg_monthly_comp": 6285.54,
+  "dept": [
+    {
+      "department": "Customer Support",
+      "headcount": 258,
+      "left": 66,
+      "attrition_pct": 25.58,
+      "avg_tenure": 4.31,
+      "avg_sat": 2.8
+    },
+    {
+      "department": "Sales",
+      "headcount": 321,
+      "left": 77,
+      "attrition_pct": 23.99,
+      "avg_tenure": 4.41,
+      "avg_sat": 2.88
+    },
+    {
+      "department": "Operations",
+      "headcount": 305,
+      "left": 61,
+      "attrition_pct": 20.0,
+      "avg_tenure": 4.48,
+      "avg_sat": 2.83
+    },
+    {
+      "department": "Human Resources",
+      "headcount": 132,
+      "left": 25,
+      "attrition_pct": 18.94,
+      "avg_tenure": 4.52,
+      "avg_sat": 2.71
+    },
+    {
+      "department": "Engineering",
+      "headcount": 323,
+      "left": 50,
+      "attrition_pct": 15.48,
+      "avg_tenure": 4.33,
+      "avg_sat": 2.81
+    },
+    {
+      "department": "Finance",
+      "headcount": 161,
+      "left": 24,
+      "attrition_pct": 14.91,
+      "avg_tenure": 4.58,
+      "avg_sat": 2.67
+    }
+  ],
+  "overtime": [
+    {
+      "overtime_flag": "No",
+      "headcount": 1082,
+      "left": 143,
+      "attrition_pct": 13.22
+    },
+    {
+      "overtime_flag": "Yes",
+      "headcount": 418,
+      "left": 160,
+      "attrition_pct": 38.28
+    }
+  ],
+  "salary_band": [
+    {
+      "salary_band": "Band 1",
+      "headcount": 386,
+      "left": 123,
+      "attrition_pct": 31.87,
+      "avg_comp": 3517.0
+    },
+    {
+      "salary_band": "Band 2",
+      "headcount": 589,
+      "left": 118,
+      "attrition_pct": 20.03,
+      "avg_comp": 5390.0
+    },
+    {
+      "salary_band": "Band 3",
+      "headcount": 370,
+      "left": 43,
+      "attrition_pct": 11.62,
+      "avg_comp": 8223.0
+    },
+    {
+      "salary_band": "Band 4",
+      "headcount": 155,
+      "left": 19,
+      "attrition_pct": 12.26,
+      "avg_comp": 11959.0
+    }
+  ],
+  "commute": [
+    {
+      "commute_distance_bucket": "0-5 km",
+      "headcount": 447,
+      "attrition_pct": 18.12
+    },
+    {
+      "commute_distance_bucket": "6-15 km",
+      "headcount": 502,
+      "attrition_pct": 19.12
+    },
+    {
+      "commute_distance_bucket": "16-30 km",
+      "headcount": 347,
+      "attrition_pct": 19.31
+    },
+    {
+      "commute_distance_bucket": "30+ km",
+      "headcount": 204,
+      "attrition_pct": 28.92
+    }
+  ]
+}
